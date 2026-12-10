@@ -1,0 +1,48 @@
+2026-12-10T19:02:05.936838 M5 GigaCheck 分块位于 dir_b/GigaCheck
+Traceback (most recent call last):
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 95, in <module>
+    docs=documents();score(name,docs);table(RUN/f'dir_b/{name}.csv',metrics(name,docs))
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 58, in score
+    model=(old.Giga if name=='GigaCheck' else old.Damasha)('cuda:0')
+  File "/home/zhongxu/projects/sparse-authorship-paper/known_location/score.py", line 153, in __init__
+    self.model = AutoModel.from_pretrained(str(root), trust_remote_code=True, local_files_only=True,
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 586, in from_pretrained
+    model_class = get_class_from_dynamic_module(
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/transformers/dynamic_module_utils.py", line 616, in get_class_from_dynamic_module
+    return get_class_in_module(class_name, final_module, force_reload=force_download)
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/transformers/dynamic_module_utils.py", line 311, in get_class_in_module
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/data/zhongxu/thinking-detection-paper/hf_cache/modules/transformers_modules/giga/modeling_gigacheck.py", line 7, in <module>
+    from gigacheck.model.mistral_ai_detector import MistralAIDetectorForSequenceClassification
+  File "/home/zhongxu/data/sparse-authorship-paper/known_location/upstream/giga/gigacheck/model/mistral_ai_detector.py", line 4, in <module>
+    from gigacheck.model.src.interval_detector.config import DetrModelConfig
+  File "/home/zhongxu/data/sparse-authorship-paper/known_location/upstream/giga/gigacheck/model/src/interval_detector/config.py", line 6, in <module>
+    from dacite import from_dict
+ModuleNotFoundError: No module named 'dacite'
+
+2026-12-10T19:02:09.633679 M5 DAMASHA-RMC 分块位于 dir_b/DAMASHA-RMC
+Traceback (most recent call last):
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 95, in <module>
+    docs=documents();score(name,docs);table(RUN/f'dir_b/{name}.csv',metrics(name,docs))
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 58, in score
+    model=(old.Giga if name=='GigaCheck' else old.Damasha)('cuda:0')
+  File "/home/zhongxu/projects/sparse-authorship-paper/known_location/score.py", line 59, in __init__
+    from torchcrf import CRF
+ModuleNotFoundError: No module named 'torchcrf'
+
+2026-12-10T19:07:26.710409 M5 GigaCheck 分块位于 dir_b/GigaCheck
+Traceback (most recent call last):
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 102, in <module>
+    docs=documents();score(name,docs);table(RUN/f'dir_b/{name}.csv',metrics(name,docs))
+  File "/home/zhongxu/.conda/envs/zx/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/zhongxu/projects/thinking-detection-paper/code/p01d/m5_dir_b.py", line 70, in score
+    raise RuntimeError("GPU occupied during M5; release and resume at saved chunk")
+RuntimeError: GPU occupied during M5; release and resume at saved chunk
+

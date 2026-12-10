@@ -1,0 +1,65 @@
+dataset,scorer,context,generator,mode,n,excluded
+RAID,Q,P0,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,Q,P0,Q,ON100,60,{}
+RAID,Q,P0,S,OFF,60,{}
+RAID,Q,P0,S,ON100,60,{}
+RAID,Q,P1a,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,Q,P1a,Q,ON100,60,{}
+RAID,Q,P1a,S,OFF,60,{}
+RAID,Q,P1a,S,ON100,60,{}
+RAID,Q,P1b,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,Q,P1b,Q,ON100,60,{}
+RAID,Q,P1b,S,OFF,60,{}
+RAID,Q,P1b,S,ON100,60,{}
+RAID,S,P0,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,S,P0,Q,ON100,60,{}
+RAID,S,P0,S,OFF,60,{}
+RAID,S,P0,S,ON100,60,{}
+RAID,S,P1a,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,S,P1a,Q,ON100,60,{}
+RAID,S,P1a,S,OFF,60,{}
+RAID,S,P1a,S,ON100,60,{}
+RAID,S,P1b,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,S,P1b,Q,ON100,60,{}
+RAID,S,P1b,S,OFF,60,{}
+RAID,S,P1b,S,ON100,60,{}
+RAID,L,P0,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,L,P0,Q,ON100,60,{}
+RAID,L,P0,S,OFF,60,{}
+RAID,L,P0,S,ON100,60,{}
+RAID,L,P1a,Q,OFF,59,"{""raid-055b47e8-7f0a-4c7f-b49e-c80f4356f5b8"": ""not_natural""}"
+RAID,L,P1a,Q,ON100,60,{}
+RAID,L,P1a,S,OFF,60,{}
+RAID,L,P1a,S,ON100,60,{}
+HC3,Q,P0,Q,OFF,60,{}
+HC3,Q,P0,Q,ON100,60,{}
+HC3,Q,P0,S,OFF,60,{}
+HC3,Q,P0,S,ON100,60,{}
+HC3,Q,P1a,Q,OFF,60,{}
+HC3,Q,P1a,Q,ON100,60,{}
+HC3,Q,P1a,S,OFF,60,{}
+HC3,Q,P1a,S,ON100,60,{}
+HC3,Q,P1b,Q,OFF,60,{}
+HC3,Q,P1b,Q,ON100,60,{}
+HC3,Q,P1b,S,OFF,60,{}
+HC3,Q,P1b,S,ON100,60,{}
+HC3,S,P0,Q,OFF,60,{}
+HC3,S,P0,Q,ON100,60,{}
+HC3,S,P0,S,OFF,60,{}
+HC3,S,P0,S,ON100,60,{}
+HC3,S,P1a,Q,OFF,60,{}
+HC3,S,P1a,Q,ON100,60,{}
+HC3,S,P1a,S,OFF,60,{}
+HC3,S,P1a,S,ON100,60,{}
+HC3,S,P1b,Q,OFF,60,{}
+HC3,S,P1b,Q,ON100,60,{}
+HC3,S,P1b,S,OFF,60,{}
+HC3,S,P1b,S,ON100,60,{}
+HC3,L,P0,Q,OFF,60,{}
+HC3,L,P0,Q,ON100,60,{}
+HC3,L,P0,S,OFF,60,{}
+HC3,L,P0,S,ON100,60,{}
+HC3,L,P1a,Q,OFF,60,{}
+HC3,L,P1a,Q,ON100,60,{}
+HC3,L,P1a,S,OFF,60,{}
+HC3,L,P1a,S,ON100,60,{}

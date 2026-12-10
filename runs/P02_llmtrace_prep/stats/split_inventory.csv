@@ -1,0 +1,13 @@
+dataset,path,documents,status
+LLMTrace,LLMTrace_dev_en.txt,5534,active
+LLMTrace,LLMTrace_test_en.txt,7012,active
+LLMTrace,LLMTrace_test_en_human.txt,2604,active
+LLMTrace,LLMTrace_train_en_human.txt,10258,active
+LLMTrace,LLMTrace_valid_en_human.txt,2056,active
+DAMASHA,DAMASHA_No_ADV_und_human.txt,0,empty
+DAMASHA,DAMASHA_test.txt,96670,active
+OpAI,OpAI_calibration_human.txt,2392,active
+OpAI,OpAI_dev_en_human.txt,4707,active
+OpAI,OpAI_test.txt,42785,active
+OpAI,OpAI_test_en_human.txt,4754,active
+OpAI,OpAI_train_en_human.txt,21781,active

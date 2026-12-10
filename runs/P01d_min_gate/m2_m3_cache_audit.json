@@ -1,0 +1,21 @@
+[
+  {
+    "family": "Q",
+    "shared_contexts": [
+      "P0",
+      "P1a",
+      "P1b"
+    ],
+    "m2_contract_sha256": "72a1942b2e5ec93ffdb7d2c53e42a223519be1d9e3c04fd19c1d8a401e859cff",
+    "m3_contract_sha256": "72a1942b2e5ec93ffdb7d2c53e42a223519be1d9e3c04fd19c1d8a401e859cff"
+  },
+  {
+    "family": "L",
+    "shared_contexts": [
+      "P0",
+      "P1a"
+    ],
+    "m2_contract_sha256": "95055523ec0c228c47a193b32eba432ab6c25952a68bc6c281bd8b848ed93316",
+    "m3_contract_sha256": "95055523ec0c228c47a193b32eba432ab6c25952a68bc6c281bd8b848ed93316"
+  }
+]

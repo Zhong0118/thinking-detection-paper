@@ -1,0 +1,26 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+
+# Local secrets (never commit .env.local)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local caches / large model & raw data artifacts
+.cache/
+.retrieval-cache/
+hf_cache/
+ms_cache/
+pip_cache/
+tmp/
+models/
+b_data/

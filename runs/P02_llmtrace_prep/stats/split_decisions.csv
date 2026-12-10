@@ -1,0 +1,11 @@
+dataset,split,language,documents,rejected,valid,invalid_fraction,repeated_offsets,anchored,right_plus_four,systematic,status
+LLMTrace,test,en,7015,3,7012,0.00042765502494654313,{},722,0,False,active
+LLMTrace,test,ru,6573,40,6533,0.006085501293169025,"{(0, 4): 40}",391,40,True,blocked
+LLMTrace,train,en,27766,12,27754,0.0004321832456961752,{},2997,0,False,active
+LLMTrace,train,ru,26545,188,26357,0.007082313053305707,"{(0, 4): 185}",1737,185,True,blocked
+LLMTrace,valid,en,5536,2,5534,0.000361271676300578,{},623,0,False,active
+LLMTrace,valid,ru,5907,46,5861,0.007787370915862536,"{(0, 4): 44}",368,44,True,blocked
+DAMASHA,No_ADV,und,96692,22,96670,0.00022752657924130228,{},0,0,False,active
+OpAI,dev,en,42363,3,42360,7.081651441116069e-05,{},0,0,False,active
+OpAI,test,en,42786,1,42785,2.3372131070911045e-05,{},0,0,False,active
+OpAI,train,en,196029,25,196004,0.0001275321508552306,{},0,0,False,active

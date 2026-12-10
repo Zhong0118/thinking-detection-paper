@@ -1,0 +1,16 @@
+固定种子 20261208。可用于评测的 ID 清单数 11。
+source_only/ 为首轮冻结的来源清单，包含异常行，仅供按 ID 回查。
+预定开发集：LLMTrace 英文 valid。预定测试集：LLMTrace 英文 test、DAMASHA、OpAI-Bench 官方 test。C-HAT-Bench 因许可未明确停用。
+各来源的人写 ID 作为独立清单。空文件表示该已核验来源中没有可确认的纯人写文档。
+逐清单计数及状态见 ../stats/split_inventory.csv。活动清单如下。
+LLMTrace_dev_en.txt
+LLMTrace_test_en.txt
+LLMTrace_test_en_human.txt
+LLMTrace_train_en_human.txt
+LLMTrace_valid_en_human.txt
+DAMASHA_test.txt
+OpAI_calibration_human.txt
+OpAI_dev_en_human.txt
+OpAI_test.txt
+OpAI_test_en_human.txt
+OpAI_train_en_human.txt

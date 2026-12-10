@@ -1,0 +1,5 @@
+dataset,window,R2_at_least_half,R2_minus_R3_significant_positive
+HC3,W150,True,True
+HC3,W300,True,True
+RAID,W150,True,True
+RAID,W300,True,True

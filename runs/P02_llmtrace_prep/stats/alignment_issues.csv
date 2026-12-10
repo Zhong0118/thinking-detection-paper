@@ -1,0 +1,343 @@
+dataset,doc_id,split,language,text_chars,issue,source
+LLMTrace,LLMTrace/train/483,train,ru,252,"单缺口原文锚点的起止偏差 (0, 4)",a207aa8313109a5f92c304affee49175
+LLMTrace,LLMTrace/train/1048,train,ru,501,"单缺口原文锚点的起止偏差 (0, 4)",fa7e76e216bb4734281baeecb484a0d9
+LLMTrace,LLMTrace/train/1129,train,ru,354,"Invalid interval (312, 358) after 0 for length 354",132e41391c1cd89a78926b3f3a6566bd
+LLMTrace,LLMTrace/train/1244,train,ru,217,"Invalid interval (141, 221) after 0 for length 217",5a6895df665656959e6317dc1707bb43
+LLMTrace,LLMTrace/train/1630,train,ru,211,"单缺口原文锚点的起止偏差 (0, 4)",ec841772dd66460b0e9d068c2208ad73
+LLMTrace,LLMTrace/train/1639,train,ru,193,"Invalid interval (42, 197) after 0 for length 193",2c4881760f85b5f534f53c02fa80edf3
+LLMTrace,LLMTrace/train/1695,train,ru,627,"单缺口原文锚点的起止偏差 (0, 4)",622192191201b1b7f65272b37af01393
+LLMTrace,LLMTrace/train/2233,train,ru,249,"Invalid interval (142, 253) after 0 for length 249",254ad9ef8f386befb2de718b46536b34
+LLMTrace,LLMTrace/train/2283,train,ru,287,"单缺口原文锚点的起止偏差 (0, 4)",990b5e0d08cdaf4b32e3d601e4c976cb
+LLMTrace,LLMTrace/train/2341,train,ru,651,"单缺口原文锚点的起止偏差 (0, 4)",dd230dc700498f0b1031e852da01609b
+LLMTrace,LLMTrace/train/2656,train,ru,85,"单缺口原文锚点的起止偏差 (0, 4)",12fd5e41c77721a072199dbec7a35d91
+LLMTrace,LLMTrace/train/2686,train,ru,103,"Invalid interval (16, 107) after 0 for length 103",c3a3e7071692bace2f98cc80d5d7a247
+LLMTrace,LLMTrace/train/3244,train,ru,128,"Invalid interval (36, 132) after 0 for length 128",f77b0fadffd3a71dc737d4ea06ee9bf0
+LLMTrace,LLMTrace/train/3719,train,ru,345,"Invalid interval (230, 349) after 0 for length 345",236142f350aa96c8a8eb4802617a4427
+LLMTrace,LLMTrace/train/3763,train,ru,535,"单缺口原文锚点的起止偏差 (0, 4)",854c0716e2e906186d7183629a8036f5
+LLMTrace,LLMTrace/train/3898,train,ru,168,"Invalid interval (65, 172) after 0 for length 168",3181ddc34ad53fa00a81b6a4135a007d
+LLMTrace,LLMTrace/train/3913,train,ru,766,"单缺口原文锚点的起止偏差 (0, 4)",f0dd33f441973c03d53e9e8388e03568
+LLMTrace,LLMTrace/train/4158,train,ru,661,"Invalid interval (542, 665) after 0 for length 661",b67bde48750c08bbc7d50c1c3b02a2ff
+LLMTrace,LLMTrace/train/4198,train,ru,281,"单缺口原文锚点的起止偏差 (0, 4)",43d71b7b41656344aae96a78ff28ae10
+LLMTrace,LLMTrace/train/4327,train,ru,750,"单缺口原文锚点的起止偏差 (0, 4)",718347ed06ada4cf8f63343bd7777acd
+LLMTrace,LLMTrace/train/4666,train,ru,616,"Invalid interval (486, 620) after 0 for length 616",ad0f1ad4584390cf8ff6bf32bc0b4fd8
+LLMTrace,LLMTrace/train/4708,train,ru,1168,"单缺口原文锚点的起止偏差 (0, 4)",31974be7fbf5f464c7a14b1de92bc249
+LLMTrace,LLMTrace/train/4753,train,ru,264,"Invalid interval (158, 268) after 0 for length 264",5c531adf79b4ab6f9260cb5fa2eef9d1
+LLMTrace,LLMTrace/train/4776,train,ru,370,"单缺口原文锚点的起止偏差 (0, 4)",bdc26fa6caec096017923d41b2c12be8
+LLMTrace,LLMTrace/train/4785,train,ru,332,"单缺口原文锚点的起止偏差 (0, 4)",a6672057a4416f718028eb632f6b9b45
+LLMTrace,LLMTrace/train/4880,train,ru,344,"单缺口原文锚点的起止偏差 (0, 4)",a69d2c35e9ff189ab8a5253ee75103d0
+LLMTrace,LLMTrace/train/4976,train,ru,235,"Invalid interval (125, 239) after 0 for length 235",6e9f9fc9d1ee196f72488b575d659db4
+LLMTrace,LLMTrace/train/5368,train,ru,559,"Invalid interval (468, 563) after 0 for length 559",79e62d3e058e7e2640c214081ceb327b
+LLMTrace,LLMTrace/train/5535,train,ru,496,"单缺口原文锚点的起止偏差 (0, 4)",9aa2a43d41382b5815e205b92e1dc10d
+LLMTrace,LLMTrace/train/5819,train,ru,899,"Invalid interval (791, 903) after 0 for length 899",ea58de8c2066c5ce8962e1390a23bb3d
+LLMTrace,LLMTrace/train/5943,train,ru,323,"单缺口原文锚点的起止偏差 (0, 4)",a362b2b7953e9129cd2d8d687d633dd9
+LLMTrace,LLMTrace/train/5977,train,ru,941,"单缺口原文锚点的起止偏差 (0, 4)",91f968a240f468766420b69a9ad9cbe0
+LLMTrace,LLMTrace/train/6150,train,ru,204,"单缺口原文锚点的起止偏差 (0, 4)",14897e5ea248add56727699ba6af2113
+LLMTrace,LLMTrace/train/6164,train,ru,247,"Invalid interval (144, 251) after 0 for length 247",4d5788a0bb3322a52ace64e6ec0431bd
+LLMTrace,LLMTrace/train/6301,train,ru,832,"单缺口原文锚点的起止偏差 (0, 4)",73941178a94a09ddc0cd5f434b922473
+LLMTrace,LLMTrace/train/6303,train,ru,665,"Invalid interval (525, 669) after 0 for length 665",79226083c3fdb4b727ee7fda3f55d7ab
+LLMTrace,LLMTrace/train/6315,train,ru,124,"Invalid interval (17, 128) after 0 for length 124",5cc75692b5e71a6fb6bcd99a775c968b
+LLMTrace,LLMTrace/train/6316,train,ru,551,"Invalid interval (382, 555) after 0 for length 551",ae9422b82fcc14f03c12de7ae945d267
+LLMTrace,LLMTrace/train/6548,train,ru,613,"单缺口原文锚点的起止偏差 (0, 4)",cbac8ebd68143ec875199e593ecc8ff0
+LLMTrace,LLMTrace/train/6596,train,ru,454,"单缺口原文锚点的起止偏差 (0, 4)",137e3a7a6406bafd3277695913866b03
+LLMTrace,LLMTrace/train/6623,train,ru,445,"单缺口原文锚点的起止偏差 (0, 4)",857edafa63a5f39e001720c2ab54635a
+LLMTrace,LLMTrace/train/6640,train,ru,652,"单缺口原文锚点的起止偏差 (0, 4)",906466493e1dca18d174e8585c0615fe
+LLMTrace,LLMTrace/train/6858,train,ru,123,"单缺口原文锚点的起止偏差 (0, 4)",1470894e78f0d94daed6cda2bc6d0b60
+LLMTrace,LLMTrace/train/7082,train,ru,257,"单缺口原文锚点的起止偏差 (0, 4)",8669f4db0678373173a45809e7353254
+LLMTrace,LLMTrace/train/7123,train,ru,458,"单缺口原文锚点的起止偏差 (0, 4)",e93cdd3106bd487d41ae18501c3cd2fd
+LLMTrace,LLMTrace/train/7214,train,ru,604,"Invalid interval (523, 608) after 0 for length 604",b03042db182d86b288a50e5b8d2176e7
+LLMTrace,LLMTrace/train/7271,train,ru,481,"单缺口原文锚点的起止偏差 (0, 4)",7a7162bcbd4802b0dea4f9c175af0641
+LLMTrace,LLMTrace/train/7650,train,ru,593,"Invalid interval (468, 597) after 0 for length 593",188b45b2400e0e599183dff5d5965bb0
+LLMTrace,LLMTrace/train/7670,train,ru,362,"Invalid interval (306, 363) after 0 for length 362",be1a4dad8b915ccfdeb4ad6714516ff1
+LLMTrace,LLMTrace/train/7803,train,ru,412,"单缺口原文锚点的起止偏差 (0, 4)",7f764d0600104dd7351516bedd71db28
+LLMTrace,LLMTrace/train/8018,train,ru,696,"单缺口原文锚点的起止偏差 (0, 4)",713443cf5e754e97568008a2649b5f74
+LLMTrace,LLMTrace/train/8087,train,ru,87,"单缺口原文锚点的起止偏差 (0, 4)",b710d4d6c7fc061a6d3d20a1345b228a
+LLMTrace,LLMTrace/train/8269,train,ru,383,"单缺口原文锚点的起止偏差 (0, 4)",5a252af6b688a3425912272d420d5bc0
+LLMTrace,LLMTrace/train/8667,train,ru,558,"单缺口原文锚点的起止偏差 (0, 4)",b64e46680b9b407a825bf4643a0a401e
+LLMTrace,LLMTrace/train/8707,train,ru,273,"Invalid interval (190, 277) after 0 for length 273",e8cceb3fc15da665fa1a4528e3b30279
+LLMTrace,LLMTrace/train/8803,train,ru,73,"单缺口原文锚点的起止偏差 (0, 4)",ae6c2a703d009ba3d2c9d9c50b910f82
+LLMTrace,LLMTrace/train/8956,train,ru,108,"Invalid interval (48, 112) after 0 for length 108",84586af3083b7f9d5bcf8e1b3a82565a
+LLMTrace,LLMTrace/train/9005,train,ru,478,"Invalid interval (359, 482) after 0 for length 478",d89c5d6f8531f38cab9517126646515e
+LLMTrace,LLMTrace/train/9031,train,ru,2119,"单缺口原文锚点的起止偏差 (0, 4)",6b325b09ca4fc5a95d0879ded834f14a
+LLMTrace,LLMTrace/train/9163,train,ru,146,"Invalid interval (58, 150) after 0 for length 146",b14f73948eb32488f0e9353b4afaec30
+LLMTrace,LLMTrace/train/9233,train,ru,773,"单缺口原文锚点的起止偏差 (0, 4)",d7cbca6e81b489784a1be66582dcaeb3
+LLMTrace,LLMTrace/train/9465,train,ru,559,"单缺口原文锚点的起止偏差 (0, 4)",18146fccd1d67be3b42a5675f9a38bb4
+LLMTrace,LLMTrace/train/9593,train,ru,190,"Invalid interval (117, 194) after 0 for length 190",5b7fe330ecafb8a3d21acf1bb15ffedb
+LLMTrace,LLMTrace/train/9726,train,ru,160,"Invalid interval (86, 164) after 0 for length 160",83f8ad4b9edae498a0610ba7083a98df
+LLMTrace,LLMTrace/train/9769,train,ru,461,"Invalid interval (358, 465) after 0 for length 461",9d6a08c92c058bef8ea9c19443ab337e
+LLMTrace,LLMTrace/train/9776,train,ru,240,"Invalid interval (140, 244) after 0 for length 240",b4d2acb5386fb9fab30aef0ae524d35a
+LLMTrace,LLMTrace/train/10252,train,ru,533,"单缺口原文锚点的起止偏差 (0, 4)",44ac0481d24c6a1d46473a4766554126
+LLMTrace,LLMTrace/train/10260,train,ru,78,"单缺口原文锚点的起止偏差 (0, 4)",64fb4ed1f01ab1deab2e762ab3d8b6d0
+LLMTrace,LLMTrace/train/10469,train,ru,496,"单缺口原文锚点的起止偏差 (0, 4)",c9e21f4fc07af858e3b1ed5087a4fdc8
+LLMTrace,LLMTrace/train/10491,train,ru,377,"单缺口原文锚点的起止偏差 (0, 7)",6e27b9d7554db569baa253b31236ed43
+LLMTrace,LLMTrace/train/10662,train,ru,221,"Invalid interval (109, 225) after 0 for length 221",e6bbe2747200a1cc06f7a3f7ba50494e
+LLMTrace,LLMTrace/train/10985,train,ru,425,"单缺口原文锚点的起止偏差 (0, 4)",46c8657b5cc4ff12db0a941eed7352bf
+LLMTrace,LLMTrace/train/11225,train,ru,205,"Invalid interval (97, 209) after 0 for length 205",dc6b94777d1d73eef453945162d09f39
+LLMTrace,LLMTrace/train/11330,train,ru,508,"Invalid interval (359, 512) after 0 for length 508",f95b6f77adbc9f93e732947be5eb43bd
+LLMTrace,LLMTrace/train/11545,train,ru,729,"单缺口原文锚点的起止偏差 (0, 4)",c5bc169611eec17941243569c732697c
+LLMTrace,LLMTrace/train/11635,train,ru,365,"单缺口原文锚点的起止偏差 (0, 4)",b21cfaf01c28990f0d6c46d3e7d62172
+LLMTrace,LLMTrace/train/11671,train,ru,752,"单缺口原文锚点的起止偏差 (0, 46)",ce02d0d7ad220baa4dad116510bc9c9f
+LLMTrace,LLMTrace/train/11692,train,ru,371,"单缺口原文锚点的起止偏差 (0, 4)",a9911b063b3a1cee2818eb5df1db263d
+LLMTrace,LLMTrace/train/11975,train,ru,387,"Invalid interval (281, 391) after 0 for length 387",ff35c611cf0d21b0f37b616b1cb56d79
+LLMTrace,LLMTrace/train/12090,train,ru,276,"Invalid interval (173, 280) after 0 for length 276",75be576ed6b3965ea89f063a669f170d
+LLMTrace,LLMTrace/train/12166,train,ru,1204,"单缺口原文锚点的起止偏差 (0, 4)",f6618a585cfde5df2608fafe12f2063a
+LLMTrace,LLMTrace/train/12221,train,ru,166,"Invalid interval (88, 170) after 0 for length 166",109a668eeac8f0dcfb91e4c8d3687947
+LLMTrace,LLMTrace/train/12318,train,ru,196,"单缺口原文锚点的起止偏差 (0, 4)",269bc720e6e3e4a867e1fb6d854d4af4
+LLMTrace,LLMTrace/train/12333,train,ru,1451,"单缺口原文锚点的起止偏差 (0, 4)",f89cd2108624477a0fd32d51d447f953
+LLMTrace,LLMTrace/train/12352,train,ru,1853,"单缺口原文锚点的起止偏差 (0, 4)",01f401e97745a55607f918cdef584acf
+LLMTrace,LLMTrace/train/12682,train,ru,524,"单缺口原文锚点的起止偏差 (0, 4)",eb3be7761f06097145c86f98f76193b9
+LLMTrace,LLMTrace/train/12766,train,ru,577,"单缺口原文锚点的起止偏差 (0, 4)",220cc24a97bf02e74b6107139f8697b0
+LLMTrace,LLMTrace/train/13066,train,ru,552,"单缺口原文锚点的起止偏差 (0, 4)",01fc691abf12cffd2bbcb7a463ec2fbb
+LLMTrace,LLMTrace/train/13092,train,ru,189,"Invalid interval (82, 193) after 0 for length 189",5bb686b2eb850a92c7a3d8e18e58f30b
+LLMTrace,LLMTrace/train/13220,train,ru,688,"单缺口原文锚点的起止偏差 (0, 4)",0b84b7eadbe6e4a21f8228e61ad99022
+LLMTrace,LLMTrace/train/13227,train,ru,356,"Invalid interval (270, 360) after 0 for length 356",eddce2a5b1cc4bdc5a69399bbb856eff
+LLMTrace,LLMTrace/train/13261,train,ru,594,"单缺口原文锚点的起止偏差 (0, 4)",e26ab9877a85d610eda2580a7059d79d
+LLMTrace,LLMTrace/train/13397,train,ru,342,"Invalid interval (260, 346) after 0 for length 342",21f8cef7398ad994ba3220b969d2a92b
+LLMTrace,LLMTrace/train/13645,train,ru,822,"单缺口原文锚点的起止偏差 (0, 4)",08cc053a93236db5573aa8e1064fcbea
+LLMTrace,LLMTrace/train/13654,train,ru,760,"单缺口原文锚点的起止偏差 (0, 4)",02c0ed6f10f54869ba49770c0a474fbc
+LLMTrace,LLMTrace/train/13683,train,ru,286,"单缺口原文锚点的起止偏差 (0, 4)",f63c6e919ca777f20be1181a1648330d
+LLMTrace,LLMTrace/train/14317,train,ru,79,"Invalid interval (44, 83) after 0 for length 79",ab9a6048b879d74a1e8f91dd930d6093
+LLMTrace,LLMTrace/train/14334,train,ru,252,"Invalid interval (126, 256) after 0 for length 252",ca5292496ff7e50ca308d95ea9687ad5
+LLMTrace,LLMTrace/train/14844,train,ru,504,"Invalid interval (391, 508) after 0 for length 504",f97d3e5ee72140b711d7b8fb603ff4b3
+LLMTrace,LLMTrace/train/14850,train,ru,497,"单缺口原文锚点的起止偏差 (0, 4)",821689aa9a14387da9118008ac04849a
+LLMTrace,LLMTrace/train/14866,train,ru,373,"单缺口原文锚点的起止偏差 (0, 4)",6bac87227de34f7962410619a78291c8
+LLMTrace,LLMTrace/train/14884,train,ru,144,"Invalid interval (32, 148) after 0 for length 144",6394e0ad635d22b9bbfa903d277d3988
+LLMTrace,LLMTrace/train/15272,train,ru,241,"Invalid interval (133, 245) after 0 for length 241",466a613864ced68d5c28ea0698798b91
+LLMTrace,LLMTrace/train/15284,train,ru,163,"单缺口原文锚点的起止偏差 (0, 4)",51cf60ed710a5cf82dcca95f4a004010
+LLMTrace,LLMTrace/train/15589,train,ru,766,"单缺口原文锚点的起止偏差 (0, 4)",11d78f2d9acce97c67b5a5b9849a4e04
+LLMTrace,LLMTrace/train/15652,train,ru,203,"Invalid interval (125, 207) after 0 for length 203",9db78467adf5921f062f507628d3828a
+LLMTrace,LLMTrace/train/15675,train,ru,833,"单缺口原文锚点的起止偏差 (0, 4)",3b05ff9150487da3d52040a0fd02c5a9
+LLMTrace,LLMTrace/train/16058,train,ru,237,"Invalid interval (129, 241) after 0 for length 237",91b8b80ed7ac5415e0f3831eec153de1
+LLMTrace,LLMTrace/train/16062,train,ru,263,"Invalid interval (146, 267) after 0 for length 263",bdf6edfaba06bc22f598a1eb7e865ee9
+LLMTrace,LLMTrace/train/16078,train,ru,152,"单缺口原文锚点的起止偏差 (0, 6)",7e85d8c179dbbe58db703dbe4124470b
+LLMTrace,LLMTrace/train/16141,train,ru,649,"Invalid interval (613, 653) after 0 for length 649",6c48edea02a89aca254bbbe0a833eb6e
+LLMTrace,LLMTrace/train/16253,train,ru,164,"Invalid interval (67, 168) after 0 for length 164",cf8ae0eca02192ee6eecd261b49ce90c
+LLMTrace,LLMTrace/train/16420,train,ru,97,"单缺口原文锚点的起止偏差 (0, 4)",a1368c6d4c4b034c25d983d78b28e488
+LLMTrace,LLMTrace/train/16467,train,ru,142,"单缺口原文锚点的起止偏差 (0, 4)",68f19d62bf9bca9c639daec3b3626323
+LLMTrace,LLMTrace/train/16481,train,ru,285,"Invalid interval (173, 289) after 0 for length 285",c22b66e591a71c801097c2affb5c6b09
+LLMTrace,LLMTrace/train/16797,train,ru,595,"Invalid interval (473, 599) after 0 for length 595",4ff0140ee627420e431beadbcbe59196
+LLMTrace,LLMTrace/train/17038,train,ru,614,"单缺口原文锚点的起止偏差 (0, 4)",b11639fc82306bbb35be8ae1c4d97e17
+LLMTrace,LLMTrace/train/17236,train,ru,1821,"单缺口原文锚点的起止偏差 (0, 4)",1dfb20cc168afcce5dfb1c71ce425f8b
+LLMTrace,LLMTrace/train/17471,train,ru,288,"单缺口原文锚点的起止偏差 (0, 4)",eee76fca0fd6c8f66de53b70c0c0b980
+LLMTrace,LLMTrace/train/17552,train,ru,428,"单缺口原文锚点的起止偏差 (0, 4)",9302f6bb1a153dfe9b1d8d6e619fb448
+LLMTrace,LLMTrace/train/17650,train,ru,94,"单缺口原文锚点的起止偏差 (0, 4)",f5497c057b94e8e01257c44bb0a6bc60
+LLMTrace,LLMTrace/train/17775,train,ru,737,"单缺口原文锚点的起止偏差 (0, 4)",1222e15133a042eccb910d25fe5a7952
+LLMTrace,LLMTrace/train/18301,train,ru,706,"单缺口原文锚点的起止偏差 (0, 4)",e54e6ceb1800d6136ffc3d0524ff7c62
+LLMTrace,LLMTrace/train/18631,train,ru,617,"单缺口原文锚点的起止偏差 (0, 4)",e45f9fe6eaccb60a327dd481a5cac68b
+LLMTrace,LLMTrace/train/18762,train,ru,587,"单缺口原文锚点的起止偏差 (0, 4)",b3f4e95ddb23c609f2663f59ac6e119c
+LLMTrace,LLMTrace/train/18777,train,ru,481,"单缺口原文锚点的起止偏差 (0, 4)",018cd0f8f9a4d423235e5b72b41675b4
+LLMTrace,LLMTrace/train/18784,train,ru,223,"单缺口原文锚点的起止偏差 (0, 4)",22015be73fc68de17185b09b9e29346a
+LLMTrace,LLMTrace/train/18879,train,ru,283,"单缺口原文锚点的起止偏差 (0, 4)",ac08c202b9269cd693cdca9dcdbbc039
+LLMTrace,LLMTrace/train/18974,train,ru,280,"单缺口原文锚点的起止偏差 (0, 4)",a2afcebe4271d9c8ac60355c93bee70f
+LLMTrace,LLMTrace/train/19181,train,ru,582,"单缺口原文锚点的起止偏差 (0, 4)",1bab9fee674e2940ae5eb50975b55e15
+LLMTrace,LLMTrace/train/19201,train,ru,212,"单缺口原文锚点的起止偏差 (0, 4)",cfffdfd397da2fe0576190e1789f772b
+LLMTrace,LLMTrace/train/19415,train,ru,443,"单缺口原文锚点的起止偏差 (0, 4)",1f1d78cabfbc88462002ae781cd8f773
+LLMTrace,LLMTrace/train/19496,train,ru,90,"单缺口原文锚点的起止偏差 (0, 4)",9f8e1ffe817c4f97a42246e4bd8abd39
+LLMTrace,LLMTrace/train/19523,train,ru,130,"Invalid interval (63, 134) after 0 for length 130",5b991937776bdc70a7277938b9faff4e
+LLMTrace,LLMTrace/train/19569,train,ru,366,"单缺口原文锚点的起止偏差 (0, 4)",7223d108150cffc1205d78eefea877dd
+LLMTrace,LLMTrace/train/19746,train,ru,146,"Invalid interval (49, 150) after 0 for length 146",a1c4a79ea2367e794885a42fcfca53bf
+LLMTrace,LLMTrace/train/19756,train,ru,734,"单缺口原文锚点的起止偏差 (0, 4)",b9de603f3ed718a7c1858f68642d60aa
+LLMTrace,LLMTrace/train/19776,train,ru,287,"单缺口原文锚点的起止偏差 (0, 4)",26a2b40569b102b20577fc9a0230a2ae
+LLMTrace,LLMTrace/train/19869,train,ru,1264,"单缺口原文锚点的起止偏差 (0, 4)",b3a7cc71947d8e2fdee01f2d5ea13eb3
+LLMTrace,LLMTrace/train/19885,train,ru,475,"单缺口原文锚点的起止偏差 (0, 4)",e80724604e9b905f7398bc910a7039f2
+LLMTrace,LLMTrace/train/19929,train,ru,933,"单缺口原文锚点的起止偏差 (0, 4)",284febd52cc668d04616c90aef69e2a0
+LLMTrace,LLMTrace/train/20182,train,ru,149,"单缺口原文锚点的起止偏差 (0, 4)",e55e1107b6cfed39e81fc102b914521d
+LLMTrace,LLMTrace/train/20295,train,ru,313,"Invalid interval (251, 317) after 0 for length 313",d143e459520f85ba5d4222dcf44a9038
+LLMTrace,LLMTrace/train/20492,train,ru,331,"Invalid interval (219, 335) after 0 for length 331",38dd56253e6e8ee92134efcbd62b5675
+LLMTrace,LLMTrace/train/20517,train,ru,299,"单缺口原文锚点的起止偏差 (0, 4)",41b874d4a44e1f411346637e867debe8
+LLMTrace,LLMTrace/train/20583,train,ru,230,"Invalid interval (136, 234) after 0 for length 230",6e42b8aa617687bf8159714f0bd37cd8
+LLMTrace,LLMTrace/train/20689,train,ru,766,"单缺口原文锚点的起止偏差 (0, 4)",bc30b03404f4018737ce3714961d8211
+LLMTrace,LLMTrace/train/20853,train,ru,794,"单缺口原文锚点的起止偏差 (0, 4)",3642052898997351ed9738346489c628
+LLMTrace,LLMTrace/train/20991,train,ru,410,"Invalid interval (318, 414) after 0 for length 410",9e5513fed721479eb59fc3f45cde1017
+LLMTrace,LLMTrace/train/21109,train,ru,642,"单缺口原文锚点的起止偏差 (0, 4)",d373fff91ad453ad1f9ded5ffd5872d2
+LLMTrace,LLMTrace/train/21264,train,ru,324,"Invalid interval (211, 328) after 0 for length 324",f56505cfeaf71ebd29b9c0084ed69ad7
+LLMTrace,LLMTrace/train/21426,train,ru,543,"单缺口原文锚点的起止偏差 (0, 4)",ce9a73334d7b2b86b188f187c86724ea
+LLMTrace,LLMTrace/train/21883,train,ru,67,"Invalid interval (34, 71) after 0 for length 67",8e0dae95f437788b4fdb5eb6065dfba3
+LLMTrace,LLMTrace/train/21987,train,ru,480,"Invalid interval (434, 484) after 0 for length 480",308bcdd07c99560c1fe40d25928fe2cc
+LLMTrace,LLMTrace/train/22006,train,ru,215,"单缺口原文锚点的起止偏差 (0, 4)",aa5f7c3cd9020a6092f37e70e3ebb829
+LLMTrace,LLMTrace/train/22100,train,ru,411,"单缺口原文锚点的起止偏差 (0, 4)",0c353ca08c5ce6b71a7f2168b1462023
+LLMTrace,LLMTrace/train/22111,train,ru,130,"Invalid interval (53, 134) after 0 for length 130",9e46177b61621a74c11c28edfda4365f
+LLMTrace,LLMTrace/train/22237,train,ru,350,"单缺口原文锚点的起止偏差 (0, 4)",5e93c67dde7046dd5fc6fc400a8952fe
+LLMTrace,LLMTrace/train/22360,train,ru,367,"单缺口原文锚点的起止偏差 (0, 4)",d986c61c88c3d6e07c7e5ec177741927
+LLMTrace,LLMTrace/train/22364,train,ru,883,"单缺口原文锚点的起止偏差 (0, 4)",c81e27146d1116076aff8a340be3a337
+LLMTrace,LLMTrace/train/22479,train,ru,814,"单缺口原文锚点的起止偏差 (0, 4)",55d634fe6efc6e510e8ed814f3318245
+LLMTrace,LLMTrace/train/22576,train,ru,133,"单缺口原文锚点的起止偏差 (0, 4)",682057e6b84331cbc081d8fca6cf6054
+LLMTrace,LLMTrace/train/22632,train,ru,324,"单缺口原文锚点的起止偏差 (0, 4)",e2a037b1f9b3d4b85b8c981d5c03ffff
+LLMTrace,LLMTrace/train/22746,train,ru,885,"单缺口原文锚点的起止偏差 (0, 4)",0afabced9c2d0b21d94dfca3251c06ab
+LLMTrace,LLMTrace/train/22791,train,ru,707,"单缺口原文锚点的起止偏差 (0, 4)",3736572853e7ae6f085b908ca569f847
+LLMTrace,LLMTrace/train/22933,train,ru,132,"单缺口原文锚点的起止偏差 (0, 4)",feb9ba6d48bbdb23dd362337330c4e96
+LLMTrace,LLMTrace/train/23046,train,ru,389,"Invalid interval (283, 393) after 0 for length 389",a4331f93173d9a206e8299d06751ec64
+LLMTrace,LLMTrace/train/23066,train,ru,317,"Invalid interval (252, 321) after 0 for length 317",1e5c1ba43da12c144591e92e175b08bb
+LLMTrace,LLMTrace/train/23250,train,ru,851,"单缺口原文锚点的起止偏差 (0, 4)",b207b0764dce77029c6eeed40db9e66c
+LLMTrace,LLMTrace/train/23570,train,ru,88,"单缺口原文锚点的起止偏差 (0, 4)",f83aaf3c4c54af7549de8f128e20f897
+LLMTrace,LLMTrace/train/23762,train,ru,393,"单缺口原文锚点的起止偏差 (0, 4)",d08888e5b2f0ac83325082e3bed157d2
+LLMTrace,LLMTrace/train/24179,train,ru,215,"Invalid interval (120, 219) after 0 for length 215",77fdb2c3ec5d4a9e23495a837da8ad5c
+LLMTrace,LLMTrace/train/24324,train,ru,84,"单缺口原文锚点的起止偏差 (0, 4)",14d96f24321e34bc7d94e02ca27d1e6f
+LLMTrace,LLMTrace/train/24338,train,ru,583,"单缺口原文锚点的起止偏差 (0, 4)",c0123b6b75904a39906d40b9da201bd0
+LLMTrace,LLMTrace/train/24702,train,ru,337,"单缺口原文锚点的起止偏差 (0, 4)",12dc7ce9727b9c03aec9f56a202f4d12
+LLMTrace,LLMTrace/train/24798,train,ru,240,"单缺口原文锚点的起止偏差 (0, 4)",4fb9ce06e0c4070fa85ddf6c416afd4e
+LLMTrace,LLMTrace/train/25057,train,ru,210,"单缺口原文锚点的起止偏差 (0, 4)",ca1e5d6596f49fcbe5bcc4b7bd284f6c
+LLMTrace,LLMTrace/train/25167,train,ru,130,"Invalid interval (40, 134) after 0 for length 130",d612d61313a25b5605fb203b29f8b61a
+LLMTrace,LLMTrace/train/25358,train,ru,222,"Invalid interval (102, 226) after 0 for length 222",49d3f452feb9cdc7dc0ffc497167958c
+LLMTrace,LLMTrace/train/25616,train,ru,712,"单缺口原文锚点的起止偏差 (0, 4)",249f032c2b90a395866626f4cc7cab6d
+LLMTrace,LLMTrace/train/25827,train,ru,359,"Invalid interval (232, 363) after 0 for length 359",c93d0470bc121ba3ca7f53db22e32e92
+LLMTrace,LLMTrace/train/25841,train,ru,780,"单缺口原文锚点的起止偏差 (0, 4)",374b50958a0153bf6f5777ea12b31b5b
+LLMTrace,LLMTrace/train/26020,train,ru,546,"单缺口原文锚点的起止偏差 (0, 4)",b321410ea3f3be8806e302ab98ffe2cf
+LLMTrace,LLMTrace/train/26120,train,ru,549,"单缺口原文锚点的起止偏差 (0, 4)",eb1c497dca90ea886772ed991ef79e9c
+LLMTrace,LLMTrace/train/26164,train,ru,272,"Invalid interval (162, 276) after 0 for length 272",8b5e35ca80668dca07999921544355a1
+LLMTrace,LLMTrace/train/26331,train,ru,135,"单缺口原文锚点的起止偏差 (0, 4)",e110bcdf797817818fe3ad9709b662b3
+LLMTrace,LLMTrace/train/26518,train,ru,359,"单缺口原文锚点的起止偏差 (0, 4)",767c381ba38a4e7ebc23211a4f099a3b
+LLMTrace,LLMTrace/train/26533,train,ru,455,"Invalid interval (317, 459) after 0 for length 455",c64537533bdda5c8e768bd911094f1ed
+LLMTrace,LLMTrace/train/29715,train,en,828,"Invalid interval (829, 828) after 0 for length 828",bb80fd9fd445b0b85bed0b82d6bf197c
+LLMTrace,LLMTrace/train/30089,train,en,80,"Invalid interval (81, 80) after 0 for length 80",cd765a8c520ab4f709e8f19d7ca63c36
+LLMTrace,LLMTrace/train/30288,train,en,106,"Invalid interval (107, 106) after 0 for length 106",22482b06f8a4773ac90930d9621f968a
+LLMTrace,LLMTrace/train/30789,train,en,272,"Invalid interval (273, 272) after 0 for length 272",8d9c89bb1949a310b1242c8fd2976678
+LLMTrace,LLMTrace/train/31170,train,en,1907,"Invalid interval (1908, 1907) after 0 for length 1907",d8b4da61e37bcddd47cb99e26edb6315
+LLMTrace,LLMTrace/train/35895,train,en,1936,"Invalid interval (1601, 1601) after 1538 for length 1936",4dd3db89da33e59a943e067d8755b288
+LLMTrace,LLMTrace/train/36853,train,en,592,"Invalid interval (593, 592) after 0 for length 592",201cbfea97d9487810762b07d470d304
+LLMTrace,LLMTrace/train/39560,train,en,208,"Invalid interval (209, 208) after 0 for length 208",921094b1d2055550fd6a00c95f9fdd77
+LLMTrace,LLMTrace/train/41685,train,en,1278,"Invalid interval (1279, 1278) after 0 for length 1278",25e54aca4e79e5c44a0320a5e0cf53ae
+LLMTrace,LLMTrace/train/42452,train,en,232,"Invalid interval (233, 232) after 0 for length 232",8b252310668762452994a2a04a9bbe24
+LLMTrace,LLMTrace/train/45618,train,en,2720,"Invalid interval (2721, 2720) after 0 for length 2720",4fe2cc6dbfe23be6e2f2b57fb4a6231a
+LLMTrace,LLMTrace/train/51195,train,en,720,"Invalid interval (721, 720) after 0 for length 720",463f9306ec31a41b6f1bf5faa67d2ee5
+LLMTrace,LLMTrace/valid/33,valid,ru,575,"单缺口原文锚点的起止偏差 (0, 4)",759436f8263739853b232aa7580d0e02
+LLMTrace,LLMTrace/valid/80,valid,ru,279,"单缺口原文锚点的起止偏差 (0, 4)",9626827052c54af17477b9d9ed373ca3
+LLMTrace,LLMTrace/valid/207,valid,ru,744,"单缺口原文锚点的起止偏差 (0, 4)",1a473d79324515059b91ad62793ada09
+LLMTrace,LLMTrace/valid/315,valid,ru,539,"单缺口原文锚点的起止偏差 (0, 4)",4e570fe17ea91770634719e0f109dd9e
+LLMTrace,LLMTrace/valid/431,valid,ru,142,"Invalid interval (37, 146) after 0 for length 142",da5e81ccbb44bf455005f2f4b4274f00
+LLMTrace,LLMTrace/valid/1471,valid,ru,759,"Invalid interval (624, 763) after 0 for length 759",d8b167bea28783d69ed8db6dc7b0a87f
+LLMTrace,LLMTrace/valid/1569,valid,ru,487,"单缺口原文锚点的起止偏差 (0, 4)",c1aefe159994545e51098c735a38f860
+LLMTrace,LLMTrace/valid/1659,valid,ru,699,文档标签 mixed，字符区间覆盖 699/699,e73bfadd27defed09d98e528c98f67e4
+LLMTrace,LLMTrace/valid/1719,valid,ru,447,"单缺口原文锚点的起止偏差 (0, 4)",80981f35c0178c4c9d4f263fbe7696d5
+LLMTrace,LLMTrace/valid/1977,valid,ru,77,"Invalid interval (8, 81) after 0 for length 77",fb5b1f1b8155d6877f72bebbe2679bd5
+LLMTrace,LLMTrace/valid/2164,valid,ru,540,"Invalid interval (391, 544) after 0 for length 540",b3a5d5e75abee5700e83b690bd1ad175
+LLMTrace,LLMTrace/valid/2179,valid,ru,595,"单缺口原文锚点的起止偏差 (0, 4)",2e7e51f7e63e60b4009d90940348d8ca
+LLMTrace,LLMTrace/valid/2276,valid,ru,1545,"单缺口原文锚点的起止偏差 (0, 4)",1b68b4fc6b94ba9213fa3151086f64b8
+LLMTrace,LLMTrace/valid/2283,valid,ru,984,"单缺口原文锚点的起止偏差 (0, 4)",8dc911383de6fa54e3bad919d1ec23c4
+LLMTrace,LLMTrace/valid/2452,valid,ru,162,"Invalid interval (92, 166) after 0 for length 162",ad5996eb7a54e8e2704f231ac27e77cf
+LLMTrace,LLMTrace/valid/2517,valid,ru,767,"单缺口原文锚点的起止偏差 (0, 4)",fbede3aef1c7cf302030a9aca343b6e0
+LLMTrace,LLMTrace/valid/2666,valid,ru,260,"Invalid interval (214, 264) after 0 for length 260",2244ccd75fc01693660445e0023852fe
+LLMTrace,LLMTrace/valid/2773,valid,ru,1726,"单缺口原文锚点的起止偏差 (0, 4)",16d44d54a267d26253522a3b206d98fc
+LLMTrace,LLMTrace/valid/2783,valid,ru,777,"单缺口原文锚点的起止偏差 (0, 4)",80296694196902e61bc0c5cc87e3bbce
+LLMTrace,LLMTrace/valid/2904,valid,ru,220,"单缺口原文锚点的起止偏差 (0, 4)",598211d0f29389b68ebb51f1734857bc
+LLMTrace,LLMTrace/valid/3045,valid,ru,429,"Invalid interval (350, 433) after 0 for length 429",8337ca7abe5b226d55fc5e3f04707c8c
+LLMTrace,LLMTrace/valid/3270,valid,ru,253,"Invalid interval (183, 257) after 0 for length 253",5c5e906bb1367331ec92ab8123209972
+LLMTrace,LLMTrace/valid/3425,valid,ru,390,"单缺口原文锚点的起止偏差 (0, 4)",c2531b4b559a98417a4ebd2100e9597f
+LLMTrace,LLMTrace/valid/3622,valid,ru,285,"Invalid interval (230, 289) after 0 for length 285",8b9a86b8a7e23e704f4eeb20191dfaf9
+LLMTrace,LLMTrace/valid/3626,valid,ru,535,"Invalid interval (462, 539) after 0 for length 535",91a07addf4f92dbd2618b08c3d08b809
+LLMTrace,LLMTrace/valid/3916,valid,ru,130,"单缺口原文锚点的起止偏差 (0, 4)",592d73ccc40310e61452d56089cd1bcc
+LLMTrace,LLMTrace/valid/3994,valid,ru,740,"单缺口原文锚点的起止偏差 (0, 4)",9b8b8973363052b775fefd45c2ca808e
+LLMTrace,LLMTrace/valid/4012,valid,ru,482,"单缺口原文锚点的起止偏差 (0, 4)",9f3ee5b9025666696f629f174f635fb9
+LLMTrace,LLMTrace/valid/4111,valid,ru,613,"单缺口原文锚点的起止偏差 (0, 4)",8774cb87f87522a881f5b945611c4562
+LLMTrace,LLMTrace/valid/4142,valid,ru,1007,"Invalid interval (931, 1011) after 0 for length 1007",f50e1ebf1f110dd5770006bf39694cf0
+LLMTrace,LLMTrace/valid/4261,valid,ru,423,"单缺口原文锚点的起止偏差 (0, 5)",a87e9c898d8bf5f62e5ea7bdd6647b45
+LLMTrace,LLMTrace/valid/4300,valid,ru,591,"单缺口原文锚点的起止偏差 (0, 4)",14f838f317cea5658060d358e0a5fad5
+LLMTrace,LLMTrace/valid/4345,valid,ru,495,"单缺口原文锚点的起止偏差 (0, 4)",523c85ff9d080326c27d1a955856d8e7
+LLMTrace,LLMTrace/valid/4498,valid,ru,496,"单缺口原文锚点的起止偏差 (0, 4)",43dbbee58cf26adca0709f284d2f9df5
+LLMTrace,LLMTrace/valid/4512,valid,ru,385,"单缺口原文锚点的起止偏差 (0, 4)",d26dee191761fbdcb08bfe9e281d9527
+LLMTrace,LLMTrace/valid/4623,valid,ru,139,"单缺口原文锚点的起止偏差 (0, 4)",a800603d511287a60dbc5dd5a20ed7b9
+LLMTrace,LLMTrace/valid/4981,valid,ru,356,"Invalid interval (215, 360) after 0 for length 356",4ff58e16e40921eba1fc37933fba9251
+LLMTrace,LLMTrace/valid/5192,valid,ru,632,"单缺口原文锚点的起止偏差 (0, 4)",8469f2ba5fa1ad8f62826f0593235014
+LLMTrace,LLMTrace/valid/5201,valid,ru,292,"Invalid interval (201, 296) after 0 for length 292",8f8f1c7b8ded58267919c4f0a456ca8a
+LLMTrace,LLMTrace/valid/5217,valid,ru,271,"Invalid interval (116, 275) after 0 for length 271",72618422b148871f027cf18175259ae8
+LLMTrace,LLMTrace/valid/5341,valid,ru,504,"单缺口原文锚点的起止偏差 (0, 4)",ac264ab407c4d6998c7c35fb05a104bb
+LLMTrace,LLMTrace/valid/5374,valid,ru,260,"单缺口原文锚点的起止偏差 (0, 4)",dd655ae07a56fc7ecc3d4980f1e59968
+LLMTrace,LLMTrace/valid/5476,valid,ru,28,"单缺口原文锚点的起止偏差 (0, 4)",7a2f127cd7cefba906324dea47579d9d
+LLMTrace,LLMTrace/valid/5555,valid,ru,112,"Invalid interval (51, 116) after 0 for length 112",698f39592afa4a8f2788be9ede3af520
+LLMTrace,LLMTrace/valid/5654,valid,ru,873,"单缺口原文锚点的起止偏差 (0, 4)",be2b519a3131da4b2c92ffb45cd7b9d3
+LLMTrace,LLMTrace/valid/5870,valid,ru,332,"单缺口原文锚点的起止偏差 (0, 4)",0e10311eca86ed2be79bd67c81319be2
+LLMTrace,LLMTrace/valid/8232,valid,en,253,"Invalid interval (254, 253) after 0 for length 253",2b444835b6d51ef64c1e875f4dcb7ac0
+LLMTrace,LLMTrace/valid/8293,valid,en,105,"Invalid interval (106, 105) after 0 for length 105",5c447159e0c4042671f9046a3ca718fb
+LLMTrace,LLMTrace/test/23,test,ru,295,"单缺口原文锚点的起止偏差 (0, 4)",68ef479e192f758cc2816e11519b4f05
+LLMTrace,LLMTrace/test/64,test,ru,315,"单缺口原文锚点的起止偏差 (0, 4)",2b8a08a013f9f316f699195b0d4dec1e
+LLMTrace,LLMTrace/test/218,test,ru,201,"Invalid interval (85, 205) after 0 for length 201",33ce47b3c1d0b3492eccbc83513f82b8
+LLMTrace,LLMTrace/test/450,test,ru,886,"单缺口原文锚点的起止偏差 (0, 4)",86f91bd56715aee9436bf593f78deedb
+LLMTrace,LLMTrace/test/533,test,ru,356,"Invalid interval (251, 360) after 0 for length 356",0f8d76d09cbc4041885859de5011a9f9
+LLMTrace,LLMTrace/test/677,test,ru,254,"单缺口原文锚点的起止偏差 (0, 4)",e5a217c62bb748b48eaa324ad1b6f668
+LLMTrace,LLMTrace/test/1171,test,ru,635,"单缺口原文锚点的起止偏差 (0, 4)",8f3d8bc99c86705f7c5ebc2db24921b2
+LLMTrace,LLMTrace/test/1513,test,ru,157,"单缺口原文锚点的起止偏差 (0, 4)",69683ce95a5bedccb381a4bf60bb1819
+LLMTrace,LLMTrace/test/1571,test,ru,327,"单缺口原文锚点的起止偏差 (0, 4)",ce20ec21d775bda7092f7d07170c025d
+LLMTrace,LLMTrace/test/1593,test,ru,328,"Invalid interval (221, 332) after 0 for length 328",b5f681f7755ab64f92ca7ac336cdbb9e
+LLMTrace,LLMTrace/test/1748,test,ru,122,"单缺口原文锚点的起止偏差 (0, 4)",0b73bd664f86559a8d390fe45d72dd59
+LLMTrace,LLMTrace/test/1863,test,ru,623,"单缺口原文锚点的起止偏差 (0, 4)",117e1a163e81ba31686b91ccd7d4f0cc
+LLMTrace,LLMTrace/test/1893,test,ru,1002,"单缺口原文锚点的起止偏差 (0, 4)",f11fa9cc07d0fa8bad309ef4ebd400fb
+LLMTrace,LLMTrace/test/2022,test,ru,120,"Invalid interval (16, 124) after 0 for length 120",630cda3220a43535d907d52c69bc7ffc
+LLMTrace,LLMTrace/test/2337,test,ru,619,"单缺口原文锚点的起止偏差 (0, 4)",e781360be06f97df0133f2bb50c33eb9
+LLMTrace,LLMTrace/test/2453,test,ru,117,"Invalid interval (48, 121) after 0 for length 117",bf7419ab18e6d096e17d58cd6a9412f5
+LLMTrace,LLMTrace/test/2859,test,ru,660,"Invalid interval (525, 664) after 0 for length 660",95b2ed0c3eebd3b3b97876d92bceb36c
+LLMTrace,LLMTrace/test/2999,test,ru,197,"单缺口原文锚点的起止偏差 (0, 4)",6f6e1a28489c73da9bfa471e7fa7105c
+LLMTrace,LLMTrace/test/3090,test,ru,795,"单缺口原文锚点的起止偏差 (0, 4)",19aec887fd7fc29d69a712daa0661999
+LLMTrace,LLMTrace/test/3236,test,ru,193,"Invalid interval (129, 197) after 0 for length 193",c438c9fec717d7a7ef17e5fa2f6bb557
+LLMTrace,LLMTrace/test/3317,test,ru,1231,"单缺口原文锚点的起止偏差 (0, 4)",30958f944f56962863cb3957bc55db3f
+LLMTrace,LLMTrace/test/3490,test,ru,730,"单缺口原文锚点的起止偏差 (0, 4)",0604e6ea6762427f87358cfe39593174
+LLMTrace,LLMTrace/test/3748,test,ru,517,"单缺口原文锚点的起止偏差 (0, 4)",5288e95e7660b0dba4c3c3d8ba3fc741
+LLMTrace,LLMTrace/test/3778,test,ru,490,"Invalid interval (317, 494) after 0 for length 490",31586325c783a2fe683e2e49a6185bcd
+LLMTrace,LLMTrace/test/3792,test,ru,104,"单缺口原文锚点的起止偏差 (0, 4)",5caffc4ab6f8acdddc52c5240ea96eb8
+LLMTrace,LLMTrace/test/4138,test,ru,70,"单缺口原文锚点的起止偏差 (0, 4)",5e37c8d5d87061cc83770522d1a55dc2
+LLMTrace,LLMTrace/test/4575,test,ru,1998,"单缺口原文锚点的起止偏差 (0, 4)",3b5751e9bdc33256c3497a91899c30d0
+LLMTrace,LLMTrace/test/4775,test,ru,73,"Invalid interval (16, 76) after 0 for length 73",c859ec3b02a6b67264f5122a2960e4e7
+LLMTrace,LLMTrace/test/4863,test,ru,242,"Invalid interval (183, 246) after 0 for length 242",a4bca2cfa35efcd07a6a70e7a31d7952
+LLMTrace,LLMTrace/test/5483,test,ru,116,"Invalid interval (59, 120) after 0 for length 116",905f70b66d4bc5d00ea2e19c60222ca7
+LLMTrace,LLMTrace/test/5519,test,ru,916,"单缺口原文锚点的起止偏差 (0, 4)",c2e5b4a1f1c85537e15eb4fa8ce1c7f3
+LLMTrace,LLMTrace/test/5552,test,ru,270,"Invalid interval (178, 274) after 0 for length 270",1f2898c0789245711367317328b01725
+LLMTrace,LLMTrace/test/5676,test,ru,331,"单缺口原文锚点的起止偏差 (0, 4)",2a4b2bf27580d9c3e1c53d47909d5aef
+LLMTrace,LLMTrace/test/5802,test,ru,468,"单缺口原文锚点的起止偏差 (0, 4)",47ee2ae1a2dcb1dbdd528e0f94247aaa
+LLMTrace,LLMTrace/test/5817,test,ru,573,"单缺口原文锚点的起止偏差 (0, 4)",0beebcec9cfbd7d59f0e622125995c96
+LLMTrace,LLMTrace/test/6040,test,ru,131,"单缺口原文锚点的起止偏差 (0, 4)",2ba6a7710cf04976e9585ec1bb725959
+LLMTrace,LLMTrace/test/6130,test,ru,357,"Invalid interval (232, 361) after 0 for length 357",d665a50500bb394c22735875fb782c07
+LLMTrace,LLMTrace/test/6138,test,ru,391,"Invalid interval (313, 395) after 0 for length 391",e2c2b37f6bb74f65a5d8dea8af58f71c
+LLMTrace,LLMTrace/test/6261,test,ru,373,"Invalid interval (292, 377) after 0 for length 373",135e1124080ca0ea185e299d3d1d95fe
+LLMTrace,LLMTrace/test/6283,test,ru,430,"单缺口原文锚点的起止偏差 (0, 4)",f445246cfd70323e2fa75346f8eddea3
+LLMTrace,LLMTrace/test/8069,test,en,532,"Invalid interval (533, 532) after 0 for length 532",b0dc2a5bbe3df26007f492d010905249
+LLMTrace,LLMTrace/test/10639,test,en,851,"Invalid interval (852, 851) after 0 for length 851",5909da7646ea0fd38544e405ebb5f101
+LLMTrace,LLMTrace/test/11689,test,en,105,"Invalid interval (106, 105) after 0 for length 105",40540e8ada22fda585967e5624cb183e
+DAMASHA,DAMASHA/No_ADV/57075,No_ADV,und,15254,空 AI 区间 </AI_End> 在原串 4859，当前打开位置 4393,
+DAMASHA,DAMASHA/No_ADV/58516,No_ADV,und,6681,空 AI 区间 </AI_End> 在原串 6672，当前打开位置 5788,
+DAMASHA,DAMASHA/No_ADV/60330,No_ADV,und,2994,AI 起始标签嵌套 <AI_Start> 在原串 10，当前打开位置 0,
+DAMASHA,DAMASHA/No_ADV/60917,No_ADV,und,589,AI 起始标签嵌套 <AI_Start> 在原串 10，当前打开位置 0,
+DAMASHA,DAMASHA/No_ADV/61149,No_ADV,und,5120,空 AI 区间 </AI_End> 在原串 4824，当前打开位置 4282,
+DAMASHA,DAMASHA/No_ADV/61260,No_ADV,und,1204,非发布格式的 AI 标签 </AI_Start> 在原串 326，当前打开位置 206,
+DAMASHA,DAMASHA/No_ADV/61383,No_ADV,und,1359,AI 起始标签嵌套 <AI_Start> 在原串 646，当前打开位置 636,
+DAMASHA,DAMASHA/No_ADV/61747,No_ADV,und,1905,空 AI 区间 </AI_End> 在原串 824，当前打开位置 795,
+DAMASHA,DAMASHA/No_ADV/61800,No_ADV,und,3538,空 AI 区间 </AI_End> 在原串 1288，当前打开位置 1050,
+DAMASHA,DAMASHA/No_ADV/62398,No_ADV,und,41670,AI 起始标签嵌套 <AI_Start> 在原串 40500，当前打开位置 38476,
+DAMASHA,DAMASHA/No_ADV/62469,No_ADV,und,1269,非发布格式的 AI 标签 <AI_End> 在原串 170，当前打开位置 0,
+DAMASHA,DAMASHA/No_ADV/62734,No_ADV,und,7999,AI 起始标签嵌套 <AI_Start> 在原串 2569，当前打开位置 2502,
+DAMASHA,DAMASHA/No_ADV/62752,No_ADV,und,1393,空 AI 区间 </AI_End> 在原串 1363，当前打开位置 1315,
+DAMASHA,DAMASHA/No_ADV/63001,No_ADV,und,1287,AI 起始标签嵌套 <AI_Start> 在原串 870，当前打开位置 841,
+DAMASHA,DAMASHA/No_ADV/63267,No_ADV,und,1262,AI 起始标签嵌套 <AI_Start> 在原串 263，当前打开位置 253,
+DAMASHA,DAMASHA/No_ADV/64075,No_ADV,und,3564,AI 起始标签嵌套 <AI_Start> 在原串 113，当前打开位置 103,
+DAMASHA,DAMASHA/No_ADV/64931,No_ADV,und,2705,AI 起始标签嵌套 <AI_Start> 在原串 1036，当前打开位置 1007,
+DAMASHA,DAMASHA/No_ADV/65307,No_ADV,und,5866,AI 起始标签嵌套 <AI_Start> 在原串 405，当前打开位置 247,
+DAMASHA,DAMASHA/No_ADV/65361,No_ADV,und,509,AI 起始标签嵌套 <AI_Start> 在原串 10，当前打开位置 0,
+DAMASHA,DAMASHA/No_ADV/65671,No_ADV,und,1219,AI 起始标签嵌套 <AI_Start> 在原串 10，当前打开位置 0,
+DAMASHA,DAMASHA/No_ADV/65896,No_ADV,und,1198,AI 起始标签嵌套 <AI_Start> 在原串 259，当前打开位置 249,
+DAMASHA,DAMASHA/No_ADV/66144,No_ADV,und,989,AI 起始标签嵌套 <AI_Start> 在原串 863，当前打开位置 834,
+OpAI,opt-9c4b33dbb395b3107f52,dev,en,3330,"Invalid interval (559, 559) after 557 for length 3330",essays-22f534bc180cd835
+OpAI,opt-17917c1ea4bb4c6634b0,dev,en,3961,"Invalid interval (0, 0) after 0 for length 3961",news-8a3ee351231d3844
+OpAI,opt-ebdd11417d402de51489,dev,en,3567,"Invalid interval (1600, 1600) after 1059 for length 3567",news-8a3ee351231d3844
+OpAI,opt-eef643f4539148da0cba,test,en,2122,"Invalid interval (807, 807) after 806 for length 2122",news-444c7ac55f4e0427
+OpAI,opt-9e88c4178d759922682c,train,en,1461,AI 起始标签嵌套 <AI_Start> 在原串 1207，当前打开位置 975,abstracts-ffc3ffc721a358d2
+OpAI,opt-b76262d4cd38d1238488,train,en,1845,由字符坐标重建的标签正文与 text_tagged 不同,abstracts-b055c3f7dd3aa95a
+OpAI,opt-64790f9567da1bba31e3,train,en,1859,由字符坐标重建的标签正文与 text_tagged 不同,abstracts-b055c3f7dd3aa95a
+OpAI,opt-5e767680dad3e86eab4d,train,en,1853,"Invalid interval (1724, 1854) after 1723 for length 1853",abstracts-b055c3f7dd3aa95a
+OpAI,opt-20068b3a9f34cbcd748d,train,en,8532,AI 起始标签嵌套 <AI_Start> 在原串 7326，当前打开位置 6516,essays-948f31c2143b93fd
+OpAI,opt-d31537073219b4a96287,train,en,3945,"Invalid interval (1653, 1653) after 1568 for length 3945",essays-867d86a713fc8b2e
+OpAI,opt-d34101c9537ff8cba140,train,en,1734,"Invalid interval (897, 897) after 896 for length 1734",essays-02a93e958e9b30ed
+OpAI,opt-615ca76ffb50045eb471,train,en,2125,AI 起始标签嵌套 <AI_Start> 在原串 115，当前打开位置 27,essays-35a66951243b981d
+OpAI,opt-b185033ab739bb4ae5d1,train,en,2757,"Invalid interval (0, 0) after 0 for length 2757",news-b4ef3bc23de1c2e1
+OpAI,opt-75e30503af1285fd7bd9,train,en,2440,"Invalid interval (458, 458) after 457 for length 2440",news-b4ef3bc23de1c2e1
+OpAI,opt-b294166143a128efa3cf,train,en,2265,"Invalid interval (1136, 1136) after 1135 for length 2265",news-b4ef3bc23de1c2e1
+OpAI,opt-e354daab5c83d1ab9f72,train,en,1777,"Invalid interval (949, 949) after 948 for length 1777",news-ef27375056fa60fb
+OpAI,opt-2ccd9a26c6fab1a321e8,train,en,1586,"Invalid interval (571, 571) after 452 for length 1586",news-ef27375056fa60fb
+OpAI,opt-8195eef352c912878979,train,en,1281,"Invalid interval (829, 829) after 828 for length 1281",news-ef27375056fa60fb
+OpAI,opt-6e89672a02484169cb18,train,en,1209,"Invalid interval (743, 743) after 742 for length 1209",news-ef27375056fa60fb
+OpAI,opt-caee2145a44fc5d742b6,train,en,902,"Invalid interval (0, 0) after 0 for length 902",news-072bb89c4b9e4bf8
+OpAI,opt-242069fcdc0bb13f03fc,train,en,788,"Invalid interval (0, 0) after 0 for length 788",news-072bb89c4b9e4bf8
+OpAI,opt-a903d8b103cb1ac55c1a,train,en,2237,"Invalid interval (838, 838) after 0 for length 2237",news-4e69d55a5bd05694
+OpAI,opt-29ad18d17e1cfe1df657,train,en,2014,"Invalid interval (838, 838) after 0 for length 2014",news-4e69d55a5bd05694
+OpAI,opt-390a5dabecd14bf6dd52,train,en,1678,"Invalid interval (448, 448) after 0 for length 1678",news-4e69d55a5bd05694
+OpAI,opt-0257f4ba19af728f282b,train,en,1438,"Invalid interval (114, 114) after 0 for length 1438",news-4e69d55a5bd05694
+OpAI,opt-b55f1599f0830371bae9,train,en,1109,"Invalid interval (185, 185) after 0 for length 1109",news-4e69d55a5bd05694
+OpAI,opt-1440178f96f7f4fbb0ba,train,en,887,"Invalid interval (516, 516) after 515 for length 887",news-4e69d55a5bd05694
+OpAI,opt-4bf9249bb43a00d194e4,train,en,797,"Invalid interval (0, 0) after 0 for length 797",news-4e69d55a5bd05694
+OpAI,opt-e5aac8c59c83664c6228,train,en,6838,非发布格式的 AI 标签 </AI_Start> 在原串 7134，当前打开位置 6405,news-83ecf7f0bc2df5ba

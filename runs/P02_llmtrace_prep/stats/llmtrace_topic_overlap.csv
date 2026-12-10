@@ -1,0 +1,7 @@
+scope,left,right,shared_topics,left_rows,right_rows
+all,train,valid,0,0,0
+all,train,test,0,0,0
+all,valid,test,0,0,0
+en,train,valid,0,0,0
+en,train,test,0,0,0
+en,valid,test,0,0,0
