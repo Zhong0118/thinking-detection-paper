@@ -1,0 +1,26 @@
+test_end_to_end (test_a1_contrasts.TestA1.test_end_to_end) ... ok
+test_paired_calibration_and_strata (test_a1_contrasts.TestA1.test_paired_calibration_and_strata) ... ok
+test_partial_and_leaks (test_extra.CollectionTests.test_partial_and_leaks) ... ok
+test_old_overlap (test_extra.ExtraTests.test_old_overlap) ... ok
+test_regression (test_extra.ExtraTests.test_regression) ... ok
+test_cache_drift (test_m4_repair.OutlineTests.test_cache_drift) ... ok
+test_four_cells_mask_pairing (test_m4_repair.OutlineTests.test_four_cells_mask_pairing) ... ok
+test_paired_bootstrap (test_m4_repair.OutlineTests.test_paired_bootstrap) ... ok
+test_quality_gate (test_m4_repair.OutlineTests.test_quality_gate) ... ok
+test_suffix_and_format (test_m4_repair.OutlineTests.test_suffix_and_format) ... ok
+test_summary_matches_same_questions (test_m4_repair.OutlineTests.test_summary_matches_same_questions) ... ok
+test_distinct_cuts_and_wiki (test_s2_recheck.ShiftTest.test_distinct_cuts_and_wiki) ... ok
+test_intersection (test_s2_recheck.ShiftTest.test_intersection) ... ok
+test_mismatched_cache (test_s2_recheck.ShiftTest.test_mismatched_cache) ... ok
+test_ties_and_direction (test_s2_recheck.ShiftTest.test_ties_and_direction) ... ok
+test_arms_and_fixed_date (test_smol_audit.TestSmol.test_arms_and_fixed_date) ... ok
+test_categories (test_smol_audit.TestSmol.test_categories) ... ok
+test_cohort (test_smol_audit.TestSmol.test_cohort) ... ok
+test_contrasts (test_smol_audit.TestSmol.test_contrasts) ... ok
+test_frozen_scores (test_smol_audit.TestSmol.test_frozen_scores) ... ok
+test_path_protection (test_smol_audit.TestSmol.test_path_protection) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.070s
+
+OK

@@ -1,0 +1,9 @@
+7c45b39e5cb9680dfc1abe6ff5d87a0c5287e192  code/p01/deploy.py
+fa2c6957b98b462789d40320518d6d553696eab2  code/p01/generate.py
+9b241152c55db50bedb40ec19299be33470f0c12  code/p01/gpu_wait.py
+6a0a2a96d6e82731e3ac5aa7b7090fc23ebe7105  code/p01/text_ops.py
+fe83c71b73bee059b697397edac01f33a91b8766  code/p01/whitebox.py
+50b82f9e94c24b731ae19c2b85d5b3b62c417a94  code/p01d/common.py
+8077a9d1e41bc13ea8d0daf5c32c88cc3c9415d4  code/p01d/m2_templates.py
+f9e79e28348c9901d5303d797461f34012c92ca3  code/p01d/m3a_gen_smollm3.py
+adfb74234da539215bb58e7e827ef4bb5a0235b2  code/p01d/m4_outline.py
