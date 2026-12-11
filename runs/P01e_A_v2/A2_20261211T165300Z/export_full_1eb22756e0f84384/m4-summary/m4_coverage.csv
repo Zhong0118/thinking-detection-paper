@@ -1,0 +1,7 @@
+dataset,masked,eligible,think,plan,common,paired_by_stratum,missing
+RAID,False,30,30,30,30,"{""RAID:books"": 10, ""RAID:news"": 10, ""RAID:wiki"": 10}",{}
+RAID,True,30,30,30,30,"{""RAID:books"": 10, ""RAID:news"": 10, ""RAID:wiki"": 10}",{}
+HC3,False,30,30,30,30,"{""HC3:reddit_eli5"": 30}",{}
+HC3,True,30,30,30,30,"{""HC3:reddit_eli5"": 30}",{}
+all,False,60,60,60,60,"{""HC3:reddit_eli5"": 30, ""RAID:books"": 10, ""RAID:news"": 10, ""RAID:wiki"": 10}",{}
+all,True,60,60,60,60,"{""HC3:reddit_eli5"": 30, ""RAID:books"": 10, ""RAID:news"": 10, ""RAID:wiki"": 10}",{}

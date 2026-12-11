@@ -1,0 +1,7 @@
+algorithm,masked,expected,n,max_abs_error,mean_abs_error,count_above_1e_4
+lapd,False,60,60,0.0,0.0,0
+fast,False,60,60,0.0,0.0,0
+w1,False,60,60,0.0,0.0,0
+lapd,True,60,60,0.0,0.0,0
+fast,True,60,60,0.0,0.0,0
+w1,True,60,60,0.0,0.0,0

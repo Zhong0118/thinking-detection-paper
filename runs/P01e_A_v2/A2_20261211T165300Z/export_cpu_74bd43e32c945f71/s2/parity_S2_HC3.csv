@@ -1,0 +1,4 @@
+dataset,detector,window,domain,protocol,checked,max_error
+HC3,S2,W150,ALL,pooled,10,1.1102230246251565e-16
+HC3,S2,W300,ALL,pooled,10,1.1102230246251565e-16
+HC3,S2,full,ALL,pooled,10,1.1102230246251565e-16

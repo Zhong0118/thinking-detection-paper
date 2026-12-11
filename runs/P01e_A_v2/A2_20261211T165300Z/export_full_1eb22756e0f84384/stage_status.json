@@ -1,0 +1,20 @@
+{
+  "scope": "full",
+  "all_requested_stages_ok": true,
+  "stages": {
+    "check": "OK 2026-12-11T16:52:07Z pid=1192987",
+    "tables": "OK 2026-12-11T16:52:08Z pid=1193063",
+    "a1": "OK 2026-12-11T16:52:13Z pid=1193107",
+    "smol": "OK 2026-12-11T16:52:17Z pid=1193197",
+    "old-m4": "OK 2026-12-11T16:52:18Z pid=1193308",
+    "s2": "OK 2026-12-11T16:52:23Z pid=1193345",
+    "s1": "OK 2026-12-11T16:52:28Z pid=1193522",
+    "smol-warm": "OK 2026-12-11T16:56:16Z pid=1194142",
+    "m4-warm": "OK 2026-12-11T16:57:04Z pid=1194143",
+    "m4-generate": "OK 2026-12-11T17:18:22Z pid=1203233",
+    "m4-score": "OK 2026-12-11T17:20:31Z pid=1229690",
+    "m4-summary": "OK 2026-12-11T17:20:36Z pid=1232311"
+  },
+  "missing_frozen": [],
+  "note": "Execution status only. Does not assign scientific support."
+}

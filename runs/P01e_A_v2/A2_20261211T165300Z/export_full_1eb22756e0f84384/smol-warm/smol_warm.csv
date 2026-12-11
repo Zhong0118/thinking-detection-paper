@@ -1,0 +1,13 @@
+cohort,phase,arm,dataset,mode,n,empty,whitespace,special_control,punctuation_symbol,short_text,long_text,legacy_nonempty,nonblank,textual,natural,w150,generated_open,generated_close,answer_markers,valid_trace,valid_trace_rate,token_eq_1,token_gt_10,q25,median,q75
+warm_only,warm,default,RAID,OFF,6,6,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,default,HC3,OFF,6,6,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,default,all,OFF,12,12,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,default,RAID,ON100,6,0,0,0,0,0,6,6,6,6,6,6,6,6,0,6,1.0,0,6,475.25,534.5,636.5
+warm_only,warm,default,HC3,ON100,6,0,0,0,0,0,6,6,6,6,6,6,6,6,0,6,1.0,0,6,377.0,525.0,540.25
+warm_only,warm,default,all,ON100,12,0,0,0,0,0,12,12,12,12,12,12,12,12,0,12,1.0,0,12,460.25,525.0,560.75
+warm_only,warm,neutral,RAID,OFF,6,6,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,neutral,HC3,OFF,6,6,0,0,0,0,0,0,0,0,6,6,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,neutral,all,OFF,12,12,0,0,0,0,0,0,0,0,12,12,0,0,0,0,0.0,0,0,0.0,0.0,0.0
+warm_only,warm,neutral,RAID,ON100,6,0,1,0,0,0,5,6,5,5,6,6,6,6,0,5,0.8333333333333334,1,5,413.5,567.5,639.0
+warm_only,warm,neutral,HC3,ON100,6,0,5,0,0,0,1,6,1,1,6,6,6,6,0,1,0.16666666666666666,5,1,1.0,1.0,1.0
+warm_only,warm,neutral,all,ON100,12,0,6,0,0,0,6,12,6,6,12,12,12,12,0,6,0.5,6,6,1.0,185.0,557.25
