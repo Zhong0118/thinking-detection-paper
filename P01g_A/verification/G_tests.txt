@@ -1,0 +1,23 @@
+test_exclusion_is_local_to_five_body_and_pairing (test_g0_f9.G0F9Tests.test_exclusion_is_local_to_five_body_and_pairing) ... ok
+test_method_sign_and_within_answer (test_g0_f9.G0F9Tests.test_method_sign_and_within_answer) ... ok
+test_no_legacy_writes (test_g0_f9.G0F9Tests.test_no_legacy_writes) ... ok
+test_bootstrap (test_g0_joint.Checks.test_bootstrap) ... ok
+test_path_guards (test_g0_joint.Checks.test_path_guards) ... ok
+test_sign (test_g0_joint.Checks.test_sign) ... ok
+test_validation (test_g0_joint.Checks.test_validation) ... ok
+test_cache (test_g_run.Core.test_cache) ... ok
+test_ceiling (test_g_run.Core.test_ceiling) ... ok
+test_common_topics (test_g_run.Core.test_common_topics) ... ok
+test_montecarlo (test_g_run.Core.test_montecarlo) ... ok
+test_sign (test_g_run.Core.test_sign) ... ok
+test_white (test_g_run.Core.test_white) ... ok
+test_deterministic_minimal_payload (test_g_split.SplitTests.test_deterministic_minimal_payload) ... ok
+test_frozen_write (test_g_split.SplitTests.test_frozen_write) ... ok
+test_held_priority_and_old_use (test_g_split.SplitTests.test_held_priority_and_old_use) ... ok
+test_shortage (test_g_split.SplitTests.test_shortage) ... ok
+test_transitive_source_title_window (test_g_split.SplitTests.test_transitive_source_title_window) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.130s
+
+OK

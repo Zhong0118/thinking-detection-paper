@@ -1,0 +1,19 @@
+Manifest 20/20, code 12/12. Stored parity rows 720/720.
+P0 W150 target 1%  |  OFF%   ON%  delta_pp   OFF/IQR   shift/IQR
+lapd Q 92.1522 74.6338 -17.5184 0.8697 -0.4385
+lapd L 94.8183 96.9922 2.1739 1.1604 0.1683
+fast Q 99.6667 95.4967 -4.17 1.9046 -0.6274
+fast L 96.49 94.6505 -1.8395 1.6013 -0.1567
+Direct G/J point estimates from absolute cells: 576
+F4 P0 [2.4435028248587636, -6.807909604519775, 14.209039548022595]
+F4 P1a [29.477401129943498, 15.169491525423725, 42.03425141242938]
+F8 lapd think O-B, X-B, M 0.68389 0.60264 0.08125
+F8 lapd plan O-B, X-B, M 0.31026 -0.39934 0.7096
+F8 fast think O-B, X-B, M 1.89403 0.97385 0.92018
+F8 fast plan O-B, X-B, M 1.62649 -0.47144 2.09793
+F8 w1 think O-B, X-B, M 4.07297 1.15683 2.91614
+F8 w1 plan O-B, X-B, M 4.90086 -1.60352 6.50438
+F9 RAID G_lapd, G_fast, J, S2 -13.7931 -10.34483 3.44828 -36.2069
+F9 HC3 G_lapd, G_fast, J, S2 -21.66667 -1.66667 20.0 -5.0
+F9 equal G_lapd, G_fast, J, S2 -17.72989 -6.00575 11.72414 -20.60345
+Aggregate arithmetic only. No access to private draws, text or school.
