@@ -1,0 +1,11 @@
+{
+  "draws": 5000,
+  "input_hash": "4452716d506a145e5c43a1733526780b696c1bf706975242fb28b44f631caa47",
+  "interval": "paired pointwise percentile including refit, conditional on historical OFF90",
+  "reuse": "Historical human calibration and evaluation sources. New generation only.",
+  "scopes": [
+    "Q_available",
+    "QS_common"
+  ],
+  "seed": 20261213
+}

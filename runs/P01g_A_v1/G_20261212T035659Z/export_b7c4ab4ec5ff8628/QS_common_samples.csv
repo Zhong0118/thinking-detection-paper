@@ -1,0 +1,5 @@
+dataset,domain,assigned,paired,calibration,test
+RAID,books,40,40,1149,319
+RAID,news,40,40,1074,321
+RAID,wiki,40,40,1174,318
+HC3,reddit_eli5,120,119,4827,994

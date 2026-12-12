@@ -1,0 +1,5 @@
+dataset,domain,old_calibration,old_human_test,blocked_old_use,duplicate_group,empty_title,formal,warm,calibration,human_test,prompts_from_old_calibration
+RAID,books,1335,333,153,3,0,40,4,1149,319,44
+RAID,news,1229,333,113,10,0,40,4,1074,321,44
+RAID,wiki,1333,333,130,0,0,40,4,1174,318,44
+HC3,reddit_eli5,4996,1000,42,1,0,120,12,4827,994,132
