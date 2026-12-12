@@ -1,0 +1,61 @@
+{
+  "commit": "de8deeb44e4ccfa3c7007ab7c03e213e650acd0f",
+  "e_code": {
+    "a1_contrasts.py": "aa6eb32968b937635c48d4c05b64704d7e7a82acaac1093c9fc3a9620999b97f",
+    "collect.py": "61c92001bf2a2cc55dffd16d364894663115c046e974b07ee23bd18ff9912231",
+    "m4_repair.py": "78f4f75ef5514611d7cc80bf46a4f340f8ff216921f797012c5231f6681a602a",
+    "old_outline.py": "76250c01710aa11ebe2a47d58c01a8aab771778afbe4f90c4e44116fbac1f4f3",
+    "preflight.py": "5b2543a895767c29cf5b82896540ce1dca6653b27a906affc0cb3d65b3ff3e8d",
+    "run_school.sh": "da27b0e84bf970f79fbcf30c7d04e417f8ac0d4e6ffd63d5f68d3983b88acee5",
+    "s2_recheck.py": "211d5e305df69038f718f3233321ac4538d45bce8653c4d3c801b77c3c713e72",
+    "smol_audit.py": "25baebf3de51b7f6bb20eb270db3e2feefe0b854ab27f9955873fea32073be37",
+    "source_blobs.txt": "59da8e042cf7b254b73a464448a0b25a3e67162f371ea1fc04c0995bdb22e784",
+    "table_audit.py": "a2597bd749d859ce8970252615ecfd7498a908867f31cdea51f95b8813926177",
+    "test_a1_contrasts.py": "8d9d8480d8035ef05a4cb6ecd3b49be55327f2da9788bec3a6a16895fe2aba21",
+    "test_extra.py": "5e0b3c6239ec12e77dabf05a96cf3270805b45feab661492c708a8d57b04d08a",
+    "test_m4_repair.py": "92afc273d852cdb76c415e8fd8e12efa9b5e2e8eadb48a510c2ced0aefe4b6ab",
+    "test_s2_recheck.py": "183bd50bfd93b0728311e08908e0282a2bfaf77576447ee7d687183fbf4dcd27",
+    "test_smol_audit.py": "3342848b456862fcafa0c20f159cc13d252eaeb22023bfede9d1ea228691d937"
+  },
+  "inputs": {
+    "runs/P01/splits/HC3-calibration.jsonl": "bae027cdd66968ddee3ce86f3b6dce75bbe7496cb8e37b055324f7b5d142149c",
+    "runs/P01/splits/HC3-human_test.jsonl": "0bba1137bc4dde35d997951d5c045bd6e3d68214dd34d7f531cb4b3a0facef7d",
+    "runs/P01/splits/HC3-test.jsonl": "f00e1ffbabca25f4e22378afaf43d062993d7e93149d3a66cafd3119b63ed988",
+    "runs/P01/splits/RAID-calibration.jsonl": "7fe766c092259010c8456227e0d634e8a4aac1c2ffcb08e679b6db319b874678",
+    "runs/P01/splits/RAID-human_test.jsonl": "105d5c5f095590f1a0cbe1f32df29ab060b0bb1e6e6f41df8ef8c9eddf0a4183",
+    "runs/P01/splits/RAID-test.jsonl": "d0ff376800aeb004771ab5f41f3870f2adffa7876f380c47490024bb0f4372fc",
+    "runs/P01d/audit/contracts/L_base.json": "95055523ec0c228c47a193b32eba432ab6c25952a68bc6c281bd8b848ed93316",
+    "runs/P01d/audit/contracts/L_smolgen.json": "95055523ec0c228c47a193b32eba432ab6c25952a68bc6c281bd8b848ed93316",
+    "runs/P01d/audit/contracts/Q_base.json": "72a1942b2e5ec93ffdb7d2c53e42a223519be1d9e3c04fd19c1d8a401e859cff",
+    "runs/P01d/audit/contracts/Q_smolgen.json": "72a1942b2e5ec93ffdb7d2c53e42a223519be1d9e3c04fd19c1d8a401e859cff",
+    "runs/P01d/report/frozen_prompts.md": "6ede7338589d0c9c64b7c8e68e534ba5c64354699bf9bf87a24d693a89776c1d",
+    "runs/P01d/report/m1_w3_prompt_stability.csv": "4e9c57fe0b083520d8d0cb43de4e628597110511fa98f6990414f886bad0b51a",
+    "runs/P01d/report/m2_m3_cache_audit.json": "c42b7a567ae1c289be53724b62d7698bd956738708c0cfc70217f7399c1c5db8",
+    "runs/P01d/report/m2_template_decomp.csv": "a41df646019584ce51b51e00fbbac8e34ccf05cc8ff89c1ed23c5f412dff2649",
+    "runs/P01d/report/m3_cross_matrix.csv": "d7d2f7c644f69f8ee58fff01cc5b07676acdf133ae7c1a83e2f79495d5cef585",
+    "runs/P01d/report/m3_valid.csv": "63fda27aeec05d01c1c4b536cc0dec0ec61df397e01aff4454b74393dfbd2d18",
+    "runs/P01d/report/m4_question_level.csv": "d773aac056275598a84882a97c76e318a22cbb8eab0d82a425addbdf13d15246",
+    "runs/P01d/report/primary_algorithm.json": "5f8fef4c128dab1445b863d7d443937b32b8eb78f3657b9a28236372e52615a4",
+    "runs/P01d/splits/HC3-S30.jsonl": "c9278ed2a0b43f540c20fe5d0bd4f969d4c20b3aef51a24a6d31d03c8599ef48",
+    "runs/P01d/splits/HC3-S60.jsonl": "73c438aa945e501410ba4efca325ab008453222c1ce82a5cecc21b70ab5caa8c",
+    "runs/P01d/splits/RAID-S30.jsonl": "313f5be3904e63e59726d3ed91d8fd34993ee0c6b3e513faa01ba170980e702f",
+    "runs/P01d/splits/RAID-S60.jsonl": "db83b253e74b2cc8cc6e72345047aa17dee04413d3c153b923e29fa9b5118792"
+  },
+  "manifest": "8e9f2cda9a0efc73a26dbbf7ad7d56f1648b57bf229e6641c65f0f3f0b733bd7",
+  "rid": "A2_20261211T165300Z",
+  "s2": {
+    "HC3": "7faf287bdd024f8a8fbf64e5aaf408d009b538a685da71640b111af1906795dd",
+    "RAID": "3948b35479e2aed68755d151b2f0c34328fbc41fbc9db1ed64ac4e931efe8d15"
+  },
+  "source_blobs": {
+    "code/p01/deploy.py": "7c45b39e5cb9680dfc1abe6ff5d87a0c5287e192",
+    "code/p01/generate.py": "fa2c6957b98b462789d40320518d6d553696eab2",
+    "code/p01/gpu_wait.py": "9b241152c55db50bedb40ec19299be33470f0c12",
+    "code/p01/text_ops.py": "6a0a2a96d6e82731e3ac5aa7b7090fc23ebe7105",
+    "code/p01/whitebox.py": "fe83c71b73bee059b697397edac01f33a91b8766",
+    "code/p01d/common.py": "50b82f9e94c24b731ae19c2b85d5b3b62c417a94",
+    "code/p01d/m2_templates.py": "8077a9d1e41bc13ea8d0daf5c32c88cc3c9415d4",
+    "code/p01d/m3a_gen_smollm3.py": "f9e79e28348c9901d5303d797461f34012c92ca3",
+    "code/p01d/m4_outline.py": "adfb74234da539215bb58e7e827ef4bb5a0235b2"
+  }
+}

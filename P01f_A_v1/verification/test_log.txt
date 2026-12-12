@@ -1,0 +1,27 @@
+test_direction_and_strict_ties (test_joint.JointChecks.test_direction_and_strict_ties) ... ok
+test_draws_and_nesting (test_joint.JointChecks.test_draws_and_nesting) ... ok
+test_output_shapes (test_joint.JointChecks.test_output_shapes) ... ok
+test_roc_ties (test_joint.JointChecks.test_roc_ties) ... ok
+test_counterexample_and_joint_draws (test_mechanism.MechanismTest.test_counterexample_and_joint_draws) ... ok
+test_cross_answer_and_missing (test_mechanism.MechanismTest.test_cross_answer_and_missing) ... ok
+test_draws_preserve_stratum_counts (test_mechanism.MechanismTest.test_draws_preserve_stratum_counts) ... ok
+test_frozen_constants (test_mechanism.MechanismTest.test_frozen_constants) ... ok
+test_mask_seed_and_duplicate_rejection (test_mechanism.MechanismTest.test_mask_seed_and_duplicate_rejection) ... ok
+test_replay_and_alignment_without_models (test_mechanism.MechanismTest.test_replay_and_alignment_without_models) ... ok
+test_aggregate_render_partial (test_runner.RunnerTests.test_aggregate_render_partial) ... ok
+test_busy_failure_and_resume (test_runner.RunnerTests.test_busy_failure_and_resume) ... ok
+test_cannot_finish_with_stale_summary (test_runner.RunnerTests.test_cannot_finish_with_stale_summary) ... ok
+test_partial_and_integrity (test_runner.RunnerTests.test_partial_and_integrity) ... ok
+test_separation_and_hash_freeze (test_runner.RunnerTests.test_separation_and_hash_freeze) ... ok
+test_visible_summary_render (test_runner.RunnerTests.test_visible_summary_render) ... ok
+test_auc_draws (test_visible.VisibleChecks.test_auc_draws) ... ok
+test_joint_and_partial_outputs (test_visible.VisibleChecks.test_joint_and_partial_outputs) ... ok
+test_joint_direction_and_units (test_visible.VisibleChecks.test_joint_direction_and_units) ... ok
+test_paired_samples (test_visible.VisibleChecks.test_paired_samples) ... ok
+test_recalibration_and_common_draws (test_visible.VisibleChecks.test_recalibration_and_common_draws) ... ok
+test_singleton_cache_corruption (test_visible.VisibleChecks.test_singleton_cache_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.399s
+
+OK

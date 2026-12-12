@@ -1,0 +1,32 @@
+{
+  "analysis": "exploratory_Qwen_only",
+  "cells": 448,
+  "contrasts": 720,
+  "file_count": 1434,
+  "held_RAID": [
+    999,
+    993
+  ],
+  "inputs_sha256": "2716e2586aceec9c3bd1834bb181344591679e8d7c92508cfe91f7b019b14921",
+  "interval": "pointwise bootstrap percentile 95%. No multiplicity adjustment.",
+  "numpy": "2.2.6",
+  "passed_parity": 720,
+  "reps": 5000,
+  "seed": 20261212,
+  "sizes": {
+    "HC3": [
+      300,
+      60,
+      4996,
+      1000
+    ],
+    "RAID": [
+      299,
+      59,
+      3897,
+      999
+    ]
+  },
+  "strata": "dataset, domain, AI M3 membership. Joint thresholds refit per replicate.",
+  "units": "cells are proportions. contrast units per row."
+}

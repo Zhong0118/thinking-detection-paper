@@ -1,0 +1,12 @@
+Historical table column mapping (public aggregates only): 720 checks
+Historical point only M2 P0 L TPR_1pct 17.3617614
+Historical point only M3 P0 L TPR_1pct 20.9887006
+Historical point only rest P0 L TPR_1pct 16.4583333
+Historical point only M2 P1a L TPR_1pct 8.0206243
+Historical point only M2 P0_minus_P1a L TPR_1pct 9.3411371
+Historical point only M3 P1a S_minus_L TPR_1pct 29.4774011
+Historical point only M2 P0 L TPR_0.5pct 27.2168339
+Historical point only M2 P0 L avgTPR_0_1pct 25.9370399
+Historical point only M2 P0 L AUROC 0.0089446
+Historical M / shared questions / rho 0.08125145634015402 59 0.23363471796804877
+No new bootstrap intervals or model results.

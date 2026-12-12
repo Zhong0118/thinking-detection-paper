@@ -1,0 +1,141 @@
+{
+  "all_requested_stages_ok": true,
+  "interpretation": "Operational status only. Exploratory analyses. Inspect coverage and missing rows.",
+  "rid": "F_20261211T182433Z",
+  "scope": "full",
+  "stages": {
+    "check": {
+      "elapsed_seconds": 0.8,
+      "files": {
+        "tests.json": "03a0020b248e3a887d47848973433edda8955533fde9f1a1e598ea5139bfa9b7"
+      },
+      "gpu": null,
+      "pid": 1318487,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:26:18+00:00",
+      "utc_start": "2026-12-11T18:26:17+00:00"
+    },
+    "joint": {
+      "elapsed_seconds": 20.174,
+      "files": {
+        "joint_cells.csv": "1111ddbd5a3e14f71f12a841c27ca2a2e18165cffa141b95572e5968da34e9d0",
+        "joint_contrasts.csv": "8a6bbb4143bcc4d05eb96c5103fe9461dfcacb8334edf298bddc49aaef031985",
+        "joint_curve.csv": "08c636b03e2036208697a720488fab154ca030845df0b2239962e18b6ffff3f0",
+        "joint_margins.csv": "fd26d8e277292bf60a2734960bfd51f26cb227491b801c9ed21465c442d97b4e",
+        "joint_parity.csv": "0dffa5ca9ff15b382af81009723c20f2275e59cff730f832a12ae7c5c32ca582",
+        "joint_run.json": "a184062d24a31783086e65df8a12211cfb2ac9b1eb13a59a3877b03f7c903656"
+      },
+      "gpu": null,
+      "pid": 1319134,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:26:51+00:00",
+      "utc_start": "2026-12-11T18:26:31+00:00"
+    },
+    "l": {
+      "elapsed_seconds": 56.916,
+      "files": {
+        "visible_run.json": "fbda1d7823ef9c0537d56545c6027dca1455b4849c4d714ca250986f61985300"
+      },
+      "gpu": "0,1",
+      "historical_inputs": {
+        "generation": "da03756a6cc0b8bccbb84c130cb2064e219b6a59463925b32abb7ecf2698d765",
+        "l": "c638d721523e175bc7ab391bd5bd1ff8b90c5862db5854eb2a3cee858c90abe4"
+      },
+      "model_fingerprint": "9f6ee6ead77afe4554492225c3e48e7b5f8880b7e7f3cb38e8bd659c94b75d87",
+      "pid": 1322878,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:29:35+00:00",
+      "utc_start": "2026-12-11T18:28:38+00:00"
+    },
+    "m4check": {
+      "elapsed_seconds": 0.405,
+      "files": {
+        "m4_cache.json": "e44a1fdf608d0b52bf3722dc731b50b322e9da999cbbfc145cb7c8c3ae8c579b"
+      },
+      "gpu": null,
+      "pid": 1318486,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:26:19+00:00",
+      "utc_start": "2026-12-11T18:26:18+00:00"
+    },
+    "mechanism": {
+      "elapsed_seconds": 60.339,
+      "files": {
+        "f10_prefix.csv": "2bc1468a4c5bb794000e35fc1b241e7ab752348422477878a5b54efe9e149cf5",
+        "f12_association.csv": "55552a61e7563a52d3a44577278382cb787acfd8ae20f0e9b60cf731e7901701",
+        "f8_decomposition.csv": "489f75036fa841bc6be87d46280f2e3811e486a5d23562ace38fdce4bcba1b9b",
+        "mechanism_checks.json": "d237871c26216c87c22e862b321c096a5a926bbe1ea159494fad05df50a8ece7"
+      },
+      "gpu": "0,1",
+      "model_fingerprint": "3cceb57826cd5dce17686f43c6bd1d1ebb151dcaa131d1da6b06187965ca5797",
+      "pid": 1320059,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:28:07+00:00",
+      "utc_start": "2026-12-11T18:27:07+00:00"
+    },
+    "news": {
+      "status": "NOT_RUN"
+    },
+    "news-summary": {
+      "status": "NOT_RUN"
+    },
+    "q": {
+      "elapsed_seconds": 27.067,
+      "files": {
+        "visible_run.json": "502b5135c5d4d2324dd785e953aa33308c5cd07e7c2befbf730b05a1239e1992"
+      },
+      "gpu": "0,1",
+      "historical_inputs": {
+        "generation": "da03756a6cc0b8bccbb84c130cb2064e219b6a59463925b32abb7ecf2698d765",
+        "q": "92a6a24bf544f1047d5048d6c74f4fd352135cd9a35104f89c144e2e5f4fb1e7"
+      },
+      "model_fingerprint": "3cceb57826cd5dce17686f43c6bd1d1ebb151dcaa131d1da6b06187965ca5797",
+      "pid": 1321932,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:28:38+00:00",
+      "utc_start": "2026-12-11T18:28:11+00:00"
+    },
+    "s2": {
+      "elapsed_seconds": 13.65,
+      "files": {
+        "visible_run.json": "16cecf9fb9e904654e953e6c202c71059971f2023678148228f362822177c651"
+      },
+      "gpu": "0",
+      "historical_inputs": {
+        "generation": "da03756a6cc0b8bccbb84c130cb2064e219b6a59463925b32abb7ecf2698d765",
+        "s2HC3": "7faf287bdd024f8a8fbf64e5aaf408d009b538a685da71640b111af1906795dd",
+        "s2RAID": "3948b35479e2aed68755d151b2f0c34328fbc41fbc9db1ed64ac4e931efe8d15"
+      },
+      "model_fingerprint": "9cd0340dfa2d214f5e31c3538fd223ada76ccf88710cbd7b51b0a5c254e11fda",
+      "pid": 1324275,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:29:49+00:00",
+      "utc_start": "2026-12-11T18:29:36+00:00"
+    },
+    "summary": {
+      "elapsed_seconds": 9.593,
+      "files": {
+        "visible_coverage.csv": "3879a087b08af8ef852a9aab4bac8c7dbb606139282bb8f47c035481d8f4c6df",
+        "visible_f11.csv": "96b729748060b4e01925f9a8109681b098eb963e67d6a5f0500c273c044f3ac2",
+        "visible_f9.csv": "b901a9ea327e61caf9b41d9956c5fade64fcd0bac4233f3c7c92c0f814d83794"
+      },
+      "gpu": null,
+      "historical_inputs": {
+        "generation": "da03756a6cc0b8bccbb84c130cb2064e219b6a59463925b32abb7ecf2698d765",
+        "l": "c638d721523e175bc7ab391bd5bd1ff8b90c5862db5854eb2a3cee858c90abe4",
+        "q": "92a6a24bf544f1047d5048d6c74f4fd352135cd9a35104f89c144e2e5f4fb1e7",
+        "s2HC3": "7faf287bdd024f8a8fbf64e5aaf408d009b538a685da71640b111af1906795dd",
+        "s2RAID": "3948b35479e2aed68755d151b2f0c34328fbc41fbc9db1ed64ac4e931efe8d15"
+      },
+      "included": [
+        "q",
+        "l",
+        "s2"
+      ],
+      "pid": 1324731,
+      "status": "OK",
+      "utc_end": "2026-12-11T18:29:59+00:00",
+      "utc_start": "2026-12-11T18:29:49+00:00"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "code_sha256": {
+    "guard.py": "21a0804c8f8e2d010cd9397f385ad7dd69ce2b37304411b9d4777a9c168bf1c9",
+    "joint.py": "56ff7384a535dc397d7ff69ff43d0bd733b16c9993016e9204723bb7de18363d",
+    "mechanism.py": "d2c575e0edec26f09e0be662c8ef55dc5837e58364614de90b43fb133800bc83",
+    "read_results.py": "aae4fe91d537fe3e50e061a6afa1ecfd0141f268bb42f47943d7d31a1991208d",
+    "reference.json": "8c088b0849610601f0f530ab3436436729716d312dc7247e06c3e4a4472711c4",
+    "run.py": "43949725b75de40613813a00034cee7936cc21a495f67d11698d21d93128b400",
+    "run_school.sh": "175d78179b44f8ce69e6dc8c4ccbd535be0f241a184e0ee6f28bd234c2693d25",
+    "test_joint.py": "917bbf14eb9c19d3e58e5e7b2b448984df23fb16e07be0d9adbe9b90376089f8",
+    "test_mechanism.py": "13d8b7ba48f1b7d540856bdcbfe6eb2342b0385428644ca59203fca2ae2712bd",
+    "test_runner.py": "d2d14df9c731c373193075c811060d63c9dd1f62c8cd67cd391a303225ccae37",
+    "test_visible.py": "78cd480b96e6f033a7a77fb0e0a46627347b1698185735f6ff51dde650f783e2",
+    "visible.py": "68be417fc79f40e1d98e979a0dc1f7d3f1a322a70fc5ad36df4d998519c52d51"
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "torch": "2.8.0",
+    "transformers": "4.57.6"
+  },
+  "python": "3.10.12",
+  "reference_commit": "de8deeb44e4ccfa3c7007ab7c03e213e650acd0f",
+  "reference_rid": "A2_20261211T165300Z",
+  "reps": 5000,
+  "seed": 20261212
+}

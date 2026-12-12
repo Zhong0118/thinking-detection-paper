@@ -1,0 +1,65 @@
+Checked 48 exported files and 15 code hashes. Exported parity flags: 238 passed.
+
+P1a 1%, all 54 point estimates reconstructed from 32 cells (pp)
+M2_Q_own_minus_L lapd=-7.5128 fast=+0.5078 fast_minus_lapd=+8.0206
+M3_I lapd=-7.9732 fast=+8.0226 fast_minus_lapd=+15.9958
+M3_Q_own_minus_L lapd=-5.8475 fast=-3.3192 fast_minus_lapd=+2.5282
+M3_Q_own_minus_S lapd=-20.2119 fast=+11.7938 fast_minus_lapd=+32.0056
+M3_S_own_minus_L lapd=+6.7373 fast=+0.8616 fast_minus_lapd=-5.8757
+M3_S_own_minus_Q lapd=+4.2655 fast=+4.2514 fast_minus_lapd=-0.0141
+
+Full M2 at P0 1%, Qwen generator, equal weights. Rates in %
+algorithm scorer OFF ON change held_FPR
+lapd Q 92.1522 74.6338 -17.5184 1.1505
+lapd L 94.8183 96.9922 2.1739 1.1004
+fast Q 99.6667 95.4967 -4.1700 1.1506
+fast L 96.4900 94.6505 -1.8395 1.3008
+
+Qwen generator. Q-L is a contrast of ON-minus-OFF changes.
+context  target sample/metric  LAPD_Q-L  Fast_Q-L  diff_RAID diff_HC3 diff_equal
+P0 1.0% 599 -19.692308 -2.330546 +17.056856 +17.666667 +17.361761
+P0 1.0% 119 -22.598870 -1.610169 +18.644068 +23.333333 +20.988701
+P0 1.0% 480 -18.958333 -2.500000 +16.666667 +16.250000 +16.458333
+P0 1.0% avgTPR -28.616466 -2.679426 +29.040746 +22.833333 +25.937040
+P0 1.0% AUROC -0.011189 -0.002244 +0.008289 +0.009600 +0.008945
+P0 0.5% 599 -28.878484 -1.661650 +30.100334 +24.333333 +27.216834
+P0 0.5% 119 -35.240113 +0.084746 +38.983051 +31.666667 +35.324859
+P0 0.5% 480 -27.291667 -2.083333 +27.916667 +22.500000 +25.208333
+P1a 1.0% 599 -7.512821 +0.507804 +12.374582 +3.666667 +8.020624
+P1a 1.0% 119 -5.847458 -3.319209 +3.389831 +1.666667 +2.528249
+P1a 1.0% 480 -7.916667 +1.458333 +14.583333 +4.166667 +9.375000
+P1a 1.0% avgTPR -11.200660 -1.140206 +15.220907 +4.900000 +10.060453
+P1a 1.0% AUROC -0.005676 -0.001304 +0.003515 +0.005230 +0.004373
+P1a 0.5% 599 -10.683389 +0.343924 +16.387960 +5.666667 +11.027313
+P1a 0.5% 119 -13.418079 -2.471751 +13.559322 +8.333333 +10.946328
+P1a 0.5% 480 -10.000000 +1.041667 +17.083333 +5.000000 +11.041667
+480 is a post-hoc complement under a shared calibration, not independent validation.
+
+M4 paired differences: observed means and existing 95% intervals
+all True lapd -0.6284 -0.8217 -0.4470
+all True fast -1.1777 -1.4781 -0.8963
+all True w1 -3.5882 -4.4672 -2.7631
+all False lapd -0.7133 -0.9058 -0.5356
+all False fast -1.3452 -1.6586 -1.0443
+all False w1 -4.3765 -5.4116 -3.3926
+RAID True lapd -0.8163 -1.1482 -0.5100
+RAID True fast -1.6143 -2.0632 -1.1857
+RAID True w1 -4.6411 -5.9060 -3.4456
+RAID False lapd -0.9110 -1.2198 -0.6199
+RAID False fast -1.7810 -2.2255 -1.3583
+RAID False w1 -5.3918 -6.8189 -4.0505
+HC3 True lapd -0.4404 -0.6379 -0.2646
+HC3 True fast -0.7412 -1.1019 -0.3844
+HC3 True w1 -2.5354 -3.6601 -1.4652
+HC3 False lapd -0.5157 -0.7355 -0.3093
+HC3 False fast -0.9093 -1.3267 -0.4971
+HC3 False w1 -3.3612 -4.8639 -2.0347
+
+S2 RAID news self. Window, n, held FP/n, TPR and AUROC in OFF/25/50/100 order
+W150 100 9/333 0.22000 0.09000 0.06000 0.02000 0.81640 0.40940 0.35006 0.25574
+W300 100 0/198 0.47000 0.13000 0.06000 0.02000 0.94859 0.59131 0.49732 0.44040
+full 100 3/333 0.93000 0.23000 0.10000 0.06000 0.99841 0.83420 0.82096 0.79453
+S2 RAID all, same_ids_windows pooled: OFF TPR, ON TPR, delta pp, delta AUROC
+W150 0.36149 0.05743 -30.40541 -0.35555
+W300 0.60135 0.09797 -50.33784 -0.31038
+full 0.96959 0.22635 -74.32432 -0.14070
