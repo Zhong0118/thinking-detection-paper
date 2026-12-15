@@ -1,0 +1,15 @@
+source,part,input,answer,eligible,context,kept,author,duplicate,date,license
+SE,data/academia.stackexchange.com/train-00000-of-00002.parquet,11422,3035,5206,3181,1183,3967,56,,
+SE,data/academia.stackexchange.com/train-00001-of-00002.parquet,11422,2565,4609,2566,954,3596,59,1682,
+SE,data/cooking.stackexchange.com/train-00000-of-00001.parquet,15036,5801,4133,4667,1224,2865,44,435,
+SE,data/history.stackexchange.com/train-00000-of-00001.parquet,6660,1717,1159,3562,483,664,12,222,
+SE,data/travel.stackexchange.com/train-00000-of-00001.parquet,16783,6877,3525,5613,1080,2405,40,768,
+SE,data/workplace.stackexchange.com/train-00000-of-00002.parquet,12272,2619,7194,2459,1350,5803,41,,
+SE,data/workplace.stackexchange.com/train-00001-of-00002.parquet,12271,3143,5696,2200,1236,4418,42,1232,
+SE,data/worldbuilding.stackexchange.com/train-00000-of-00004.parquet,7245,960,3480,2805,803,2661,16,,
+SE,data/worldbuilding.stackexchange.com/train-00001-of-00004.parquet,7244,1198,3419,2627,753,2647,19,,
+SE,data/worldbuilding.stackexchange.com/train-00002-of-00004.parquet,7244,1252,3523,2469,658,2855,10,,
+SE,data/worldbuilding.stackexchange.com/train-00003-of-00004.parquet,7244,780,2148,1665,352,1777,19,2651,
+arXiv,data/train-00004-of-00011.parquet,293149,23395,10009,,5809,4197,3,188530,71215
+arXiv,data/train-00005-of-00011.parquet,293149,24430,9893,,5638,4251,4,,258826
+arXiv,data/train-00006-of-00011.parquet,293149,8132,2707,,1497,1210,,,282310

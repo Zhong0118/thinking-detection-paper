@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-12T14:48:26.597115+00:00",
+  "run": "Q-natural-1",
+  "pairs": 144,
+  "target": 4611,
+  "decode_seconds": 307.6543608929496,
+  "seconds_last_batch": 236.84335182997165,
+  "counts": {
+    "SE_OFF": {
+      "requests": 72,
+      "valid": 72,
+      "tokens": 64234,
+      "think_tokens": 0,
+      "answer_tokens": 64162,
+      "leak": 0,
+      "echo": 0,
+      "refusal_flag": 0,
+      "w150_valid": 71,
+      "length_stop": 0,
+      "format_error": 0
+    },
+    "SE_ON100": {
+      "requests": 72,
+      "valid": 72,
+      "tokens": 118169,
+      "think_tokens": 62469,
+      "answer_tokens": 55412,
+      "leak": 0,
+      "echo": 0,
+      "refusal_flag": 0,
+      "w150_valid": 70,
+      "length_stop": 0,
+      "format_error": 0
+    },
+    "arXiv_OFF": {
+      "requests": 72,
+      "valid": 72,
+      "tokens": 11453,
+      "think_tokens": 0,
+      "answer_tokens": 11381,
+      "leak": 0,
+      "echo": 0,
+      "refusal_flag": 0,
+      "w150_valid": 9,
+      "length_stop": 0,
+      "format_error": 0
+    },
+    "arXiv_ON100": {
+      "requests": 72,
+      "valid": 72,
+      "tokens": 47924,
+      "think_tokens": 34596,
+      "answer_tokens": 13040,
+      "leak": 0,
+      "echo": 3,
+      "refusal_flag": 0,
+      "w150_valid": 21,
+      "length_stop": 0,
+      "format_error": 0
+    },
+    "SE_pairs": {
+      "eligible": 69
+    },
+    "arXiv_pairs": {
+      "eligible": 7
+    }
+  },
+  "complete": false
+}

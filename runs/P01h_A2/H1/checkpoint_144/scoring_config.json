@@ -1,0 +1,10 @@
+{
+  "protocol": "bde72f94fb6200ed63558092f568d225406a8fd395d65e6b403010ad5a676998",
+  "scripts": {
+    "../p01/deploy.py": "70d816bddb334b139928a70b7bbb331670eb1cf8587adf1d7339be3bfe93be12",
+    "../p01/whitebox.py": "0397fb9b2851c0ebce04b8fbe136d6521fb696650225fcf0b09576950c6cdb86",
+    "../p01d/m2_templates.py": "625ac07034763d5a3ddcbc09ac793a26bc64ab3fd632ae4374e3901c18bd0396",
+    "h1_score.py": "1e8db9e4ee3643891c5fd7b2a3c95f40e76dfb2e706e0e18c863e4fed5321980",
+    "moments.py": "5b97a849c18e3b3b28df5ad292bc5f343584b32984660ff1ecf643924fc36636"
+  }
+}

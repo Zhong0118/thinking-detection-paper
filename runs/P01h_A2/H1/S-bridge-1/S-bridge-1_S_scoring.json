@@ -1,0 +1,9 @@
+{
+  "run": "S-bridge-1",
+  "family": "S",
+  "done": 9177,
+  "target": 9177,
+  "complete": true,
+  "elapsed": 1043.0288534329738,
+  "peak_gib": 7.44912052154541
+}

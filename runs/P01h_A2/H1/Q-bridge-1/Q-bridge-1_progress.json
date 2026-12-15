@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-12T23:58:33.045721+00:00",
+  "run": "Q-bridge-1",
+  "pairs": 4611,
+  "target": 4611,
+  "decode_seconds": 8918.32575951994,
+  "seconds_last_batch": 197.97178828896722,
+  "counts": {
+    "SE_OFF": {
+      "requests": 2018,
+      "valid": 2017,
+      "tokens": 1038199,
+      "think_tokens": 0,
+      "answer_tokens": 1036182,
+      "leak": 0,
+      "echo": 0,
+      "refusal_flag": 0,
+      "w150_valid": 2017,
+      "length_stop": 1,
+      "format_error": 0
+    },
+    "SE_ON100": {
+      "requests": 2018,
+      "valid": 2016,
+      "tokens": 2400860,
+      "think_tokens": 1294121,
+      "answer_tokens": 1098673,
+      "leak": 0,
+      "echo": 0,
+      "refusal_flag": 0,
+      "w150_valid": 2016,
+      "length_stop": 2,
+      "format_error": 2
+    },
+    "arXiv_OFF": {
+      "requests": 2593,
+      "valid": 2592,
+      "tokens": 1285683,
+      "think_tokens": 0,
+      "answer_tokens": 1283091,
+      "leak": 0,
+      "echo": 110,
+      "refusal_flag": 0,
+      "w150_valid": 2592,
+      "length_stop": 1,
+      "format_error": 0
+    },
+    "arXiv_ON100": {
+      "requests": 2593,
+      "valid": 2592,
+      "tokens": 2853873,
+      "think_tokens": 1459688,
+      "answer_tokens": 1383816,
+      "leak": 0,
+      "echo": 183,
+      "refusal_flag": 0,
+      "w150_valid": 2592,
+      "length_stop": 1,
+      "format_error": 1
+    },
+    "SE_pairs": {
+      "eligible": 2015
+    },
+    "arXiv_pairs": {
+      "eligible": 2591
+    }
+  },
+  "complete": true
+}

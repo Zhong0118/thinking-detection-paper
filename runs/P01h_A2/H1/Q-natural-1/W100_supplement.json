@@ -1,0 +1,16 @@
+{
+  "code": {
+    "audit.py": "0082c21821eab9e52ad474e572fef23727896b923ee57ff2cb04ac0048a6f3c4",
+    "h1.sh": "7feb65e2e2f820fb198f5e72c386f5882ecfeca2ac3b50145be4b6986d36de2d",
+    "h1_analyze.py": "24a4aaed5d862459a497825bd839361304a71d99267267df9f75b267d2da905a",
+    "h1_compare.py": "1c868b2651cd0dc1e794bfaab2e48677250065f54bc4072a1f880f90aaf4fd4e",
+    "h1_queue.sh": "ecd95e8048e29696342df2e179502c13c30a83c0e42652fbd1c5abe2ae02d47a",
+    "h1_short.py": "de85db5dcd2b8344b81410546fb09a83891cb94e807a8e2ba216788abbd61140",
+    "uncertainty.py": "c3181711f3deab3428b8686a7740296d484cc70b3677334b7b933e685058fd7f"
+  },
+  "mode": "post-pilot length sensitivity, before formal scoring",
+  "primary_change": false,
+  "reason": "0/8 arXiv pairs reached W150 in first formal batch; 7/72 in first 144 pairs. No regeneration.",
+  "scores": "same Q/L scoring pairs, new W100 thresholds within the original W150-eligible human pools",
+  "subset": "all naturally completed parsed answers reaching 100 words in Q-natural-1 and S-natural-1"
+}

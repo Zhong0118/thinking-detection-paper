@@ -1,0 +1,10 @@
+{
+  "assist_sha": "0c0631a1c11b597d5d4f4f98ba9a4e62a48dee69bf0c0e38662182e2fbf55db7",
+  "auxiliary_card": 1,
+  "dispatch_sha": "41b350aadccb7d3787c66fb3d72d03537d5f346b5d13aaeec14e170410a431ab",
+  "original_worker": "h1_single.sh",
+  "primary_card": 0,
+  "prior_launcher": "7feb65e2e2f820fb198f5e72c386f5882ecfeca2ac3b50145be4b6986d36de2d",
+  "purpose": "Schedule tasks on a second free card without changing the study",
+  "since": "2026-12-13 00:17 +0800"
+}

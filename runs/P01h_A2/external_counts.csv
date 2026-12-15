@@ -1,0 +1,15 @@
+source,domain,total,calibration,human_test,prompt
+SE,academia,2137,1068,641,428
+SE,cooking,1224,612,367,245
+SE,history,483,241,145,97
+SE,travel,1080,540,324,216
+SE,workplace,2586,1293,775,518
+SE,worldbuilding,2566,1283,769,514
+arXiv,cs,5038,2519,1511,1008
+arXiv,econ,120,60,36,24
+arXiv,eess,675,337,203,135
+arXiv,math,861,430,258,173
+arXiv,physics_other,5311,2655,1593,1063
+arXiv,q-bio,436,218,130,88
+arXiv,q-fin,62,31,18,13
+arXiv,stat,441,220,132,89
